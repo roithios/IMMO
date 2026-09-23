@@ -1,0 +1,10 @@
+.env
+.postgres-admin.env
+.pg-admin-password.tmp
+.idea/
+.vscode/
+backend/target/
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins*
+*.iml

@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:immo_togo;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+  flyway:
+    enabled: false
+app:
+  jwt:
+    secret: c2VjcmV0LWRlLXRlc3QtaW1tby10b2dvLXRyZXMtbG9uZy0zMmJ5dGVz
+    expiration-seconds: 3600
+  cors:
+    allowed-origins: "*"
+cloudinary:
+  cloud-name: test
+  api-key: test
+  api-secret: test

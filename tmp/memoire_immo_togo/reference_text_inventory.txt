@@ -1,0 +1,698 @@
+P0001	[Normal]	N° d'ordre : XXXX
+P0003	[Normal]	MEMOIRE DE FIN DE FORMATION EN VUE DE L'OBTENTION DU
+P0004	[Normal]	DIPLOME DE LICENCE PROFESSIONNELLE
+P0005	[Normal]	Etablissement : iPNet Next Generation Institute of Technology (IIT)
+P0006	[Normal]	Domaine : Sciences et Technologies
+P0007	[Normal]	Mention : Informatique
+P0008	[Normal]	Spécialité : Génie Logiciel
+P0009	[Normal]	Promotion : 2025
+P0011	[Normal]	THEME :
+P0013	[Normal]	CEET-CONNECT : APPLICATION MOBILE
+P0014	[Normal]	DE GESTION ET DE RECHARGE
+P0015	[Normal]	DES COMPTEURS ÉLECTRIQUES
+P0016	[Normal]	PRÉPAYÉS CASH POWER
+P0018	[Normal]	Présenté par :
+P0019	[Normal]	[Votre NOM et Prénoms]
+P0022	[Heading 1]	DÉDICACE
+P0024	[Normal]	Je dédie ce travail :
+P0026	[List Paragraph]	À Dieu Tout-Puissant, pour sa grâce infinie, sa guidance constante et sa sagesse accordée tout au long de ce parcours académique exigeant.
+P0027	[List Paragraph]	À mes parents, pour leur sacrifice silencieux, leur soutien indéfectible, leur amour inconditionnel et leurs prières incessantes qui m'ont donné la force d'avancer chaque jour. Ce travail est le fruit de vos sacrifices et de votre foi en moi.
+P0028	[List Paragraph]	À toute ma famille, pour leurs encouragements, leur affection et leur présence bienveillante à chaque étape de ma vie.
+P0029	[List Paragraph]	À tous mes amis et camarades de promotion, avec qui j'ai partagé les défis, les doutes et les joies de cette formation. Votre soutien mutuel a été une ressource précieuse.
+P0031	[Normal]	Que chacun trouve ici l'expression sincère de ma profonde gratitude et de ma reconnaissance éternelle.
+P0033	[Heading 1]	REMERCIEMENTS
+P0035	[Normal]	La réalisation de ce mémoire a été rendue possible grâce au concours précieux de nombreuses personnes à qui je tiens à exprimer mes sincères remerciements.
+P0037	[Normal]	Je tiens tout d'abord à exprimer ma profonde gratitude à M. BATANA Pawou, le Directeur Général de l'iPNet Next Generation Institute of Technology, pour sa vision stratégique, son engagement constant pour l'excellence académique et son dévouement au profit de la jeunesse togolaise.
+P0038	[Normal]	Mes remerciements vont également à M. BATANA Alou Pougnozi, Directeur Académique et Directeur de mémoire, dont l'encadrement rigoureux, les conseils judicieux et la disponibilité ont guidé chaque étape de ce travail. Sa rigueur intellectuelle et son sens aigu du terrain ont été une source d'inspiration constante.
+P0039	[Normal]	Je voudrais également témoigner ma reconnaissance à M. SHABAN Abdoulatif, pour sa disponibilité, son écoute attentive et ses précieux conseils qui ont enrichi mon parcours au sein de l'institut.
+P0040	[Normal]	Un merci particulier à M. AYENA Adébayor, dont les cours magistraux m'ont ouvert les portes du monde de la programmation professionnelle et m'ont fourni les bases solides sur lesquelles repose ce projet.
+P0041	[Normal]	Je n'oublie pas M. AHOUNDA, pour son ouverture d'esprit, son accompagnement bienveillant et ses encouragements sincères qui ont positivement marqué mon évolution personnelle et professionnelle.
+P0042	[Normal]	Je tiens également à remercier l'ensemble du corps professoral de la filière Génie Logiciel de l'iPNet IIT, pour la qualité de la formation dispensée tout au long de ces trois années académiques, une formation à la fois théorique et profondément ancrée dans les réalités du marché.
+P0043	[Normal]	Enfin, j'adresse mes remerciements les plus chaleureux à mes collègues, amis et à toutes les personnes qui, de près ou de loin, ont contribué à la réalisation de ce projet par leurs conseils, leurs retours d'expérience et leur soutien moral.
+P0045	[Normal]	Merci à tous.
+P0047	[Heading 1]	AVANT-PROPOS
+P0049	[Normal]	Le Génie Logiciel est un domaine en constante évolution et occupe une place essentielle dans la transformation numérique des entreprises, des institutions et des ménages. À travers ce mémoire, j'ai eu l'opportunité de passer de la théorie à la pratique en mobilisant l'ensemble des connaissances acquises tout au long de mes trois années de formation pour répondre à un besoin réel et concret du quotidien des citoyens togolais.
+P0050	[Normal]	Ce travail marque l'aboutissement de mon parcours en Licence Professionnelle en Génie Logiciel à l'iPNet Next Generation Institute of Technology. Il est le fruit de plusieurs mois de réflexion approfondie, d'analyse du terrain, de conception rigoureuse et de développement technique, avec pour objectif de concevoir une application mobile dédiée à la gestion intelligente des compteurs d'électricité prépayés Cash Power de la Compagnie Énergie Électrique du Togo (CEET).
+P0051	[Normal]	L'idée de ce projet est née d'un constat simple et universel dans les ménages togolais : les coupures d'électricité imprévues causées non par des pannes du réseau, mais par l'épuisement silencieux du solde Cash Power, faute de visibilité et d'outils adaptés. Ce mémoire, à la fois technique et ancré dans les réalités sociales du Togo, se veut une contribution concrète à la digitalisation des services utilitaires en Afrique de l'Ouest.
+P0052	[Normal]	Il pourra servir de référence et d'inspiration à ceux qui s'intéressent à l'application des technologies Flutter et Supabase dans le domaine des utilitaires publics, que ce soit dans un cadre académique, professionnel ou entrepreneurial.
+P0054	[Heading 1]	RÉSUMÉ
+P0056	[Normal]	Ce mémoire présente la conception et le développement de CEET-CONNECT, une application mobile innovante dédiée à la gestion intelligente des compteurs d'électricité prépayés Cash Power de la Compagnie Énergie Électrique du Togo (CEET). L'idée est venue d'un constat simple mais aux conséquences économiques et sociales significatives : des millions d'abonnés togolais subissent régulièrement des coupures d'électricité imprévues, non dues à des défaillances du réseau, mais à l'épuisement non détecté de leur solde prépayé, faute de tout outil de suivi accessible et adapté.
+P0057	[Normal]	La solution développée est une application mobile native, accessible sur Android et iOS, qui centralise en une seule interface : la consultation du solde Cash Power en temps réel, l'estimation intelligente de l'autonomie restante exprimée en jours, un système d'alertes SMS proactives avant toute coupure, et l'achat instantané de recharges via les plateformes de Mobile Money togolaises TMoney et Flooz, avec génération immédiate du jeton à 20 chiffres.
+P0058	[Normal]	Techniquement, la solution repose sur une architecture moderne et économique : Flutter pour le développement cross-platform de l'interface mobile et Supabase comme backend-as-a-service assurant la base de données PostgreSQL, l'authentification sécurisée, les API temps réel et les notifications push.
+P0059	[Normal]	Le projet s'appuie sur une analyse rigoureuse du terrain togolais, une critique structurée de l'existant, et une approche de développement itérative basée sur le framework Agile Scrum. Il aboutit à un prototype fonctionnel, pensé pour évoluer, et surtout conçu pour répondre aux besoins réels des abonnés CEET.
+P0061	[Normal]	Mots clés : CEET-CONNECT, Cash Power, Flutter, Supabase, Mobile Money, TMoney, Flooz, Application Mobile, Togo, Compteur Prépayé, Digitalisation.
+P0063	[Heading 1]	GLOSSAIRE
+P0065	[Normal]	API (Application Programming Interface) : Interface de programmation permettant à deux applications de communiquer entre elles de manière standardisée.
+P0066	[Normal]	Authentification : Processus permettant de vérifier l'identité d'un utilisateur grâce à des identifiants (email, mot de passe, OTP, etc.).
+P0067	[Normal]	Backend : Partie serveur d'une application gérant la logique métier, le traitement des données et la communication avec la base de données.
+P0068	[Normal]	Base de données : Système organisé de stockage des informations (utilisateurs, compteurs, transactions, jetons) utilisé par l'application.
+P0069	[Normal]	Cash Power : Système de recharge prépayée de compteurs électriques déployé par la CEET au Togo, utilisant des jetons à 20 chiffres pour créditer le compteur.
+P0070	[Normal]	CEET : Compagnie Énergie Électrique du Togo. Société nationale fournissant l'électricité à plus de 380 000 abonnés actifs sur le territoire togolais.
+P0071	[Normal]	CEET-CONNECT : Application mobile objet de ce mémoire, dédiée à la gestion intelligente des compteurs prépayés Cash Power de la CEET.
+P0072	[Normal]	Dashboard (Tableau de bord) : Interface qui regroupe et affiche les informations clés sur l'état des compteurs enregistrés par l'utilisateur.
+P0073	[Normal]	Diagramme : Représentation visuelle standardisée d'un système ou d'un processus, réalisée en langage UML.
+P0074	[Normal]	Diagramme de classes : Représente la structure statique d'un système, ses entités (classes), leurs attributs et leurs relations.
+P0075	[Normal]	Diagramme de séquence : Illustre l'ordre des messages échangés entre les objets du système dans un scénario précis.
+P0076	[Normal]	Diagramme de cas d'utilisation : Visualise les interactions entre les acteurs (utilisateurs) et les fonctionnalités du système.
+P0077	[Normal]	Flooz : Service de Mobile Money de l'opérateur Moov Africa au Togo, permettant les transferts et paiements par téléphone mobile.
+P0078	[Normal]	Flutter : Framework open-source développé par Google permettant de créer des applications mobiles multiplateformes (Android, iOS) à partir d'un code source unique en langage Dart.
+P0079	[Normal]	Frontend : Partie visible d'une application, interface utilisateur avec laquelle l'abonné interagit directement.
+P0080	[Normal]	Jeton (Token Cash Power) : Code numérique à 20 chiffres généré lors d'un achat de crédit électrique, à saisir physiquement sur le compteur pour le recharger.
+P0081	[Normal]	JWT (JSON Web Token) : Standard ouvert de création de jetons d'accès sécurisés permettant l'authentification et l'autorisation des utilisateurs dans une API REST.
+P0082	[Normal]	Mobile Money : Service de paiement et de transfert d'argent via téléphone mobile, très répandu en Afrique de l'Ouest. Au Togo : TMoney (Togocom) et Flooz (Moov Africa).
+P0083	[Normal]	OTP (One-Time Password) : Code à usage unique, valable une seule fois et pour une durée limitée, utilisé pour sécuriser l'authentification.
+P0084	[Normal]	PostgreSQL : Système de gestion de bases de données relationnelles open-source, puissant et conforme aux standards SQL, utilisé par Supabase.
+P0085	[Normal]	Push Notification : Message automatique envoyé à l'application mobile de l'utilisateur, même lorsque l'application n'est pas ouverte.
+P0086	[Normal]	RLS (Row-Level Security) : Fonctionnalité de Supabase/PostgreSQL permettant de contrôler l'accès aux données au niveau de chaque ligne de la base de données.
+P0087	[Normal]	Scrum : Cadre de travail Agile organisant le développement en sprints courts et itératifs, favorisant la livraison progressive de valeur.
+P0088	[Normal]	SMS Gateway : Passerelle permettant l'envoi programmatique de SMS depuis une application vers des numéros de téléphone. Dans ce projet : AfricasTalking.
+P0089	[Normal]	Supabase : Plateforme open-source de Backend-as-a-Service (BaaS) offrant une base de données PostgreSQL, une authentification, des API auto-générées et des abonnements temps réel.
+P0090	[Normal]	TMoney : Service de Mobile Money de l'opérateur Togocom au Togo, permettant les paiements, transferts et achats de services via téléphone mobile.
+P0091	[Normal]	UML (Unified Modeling Language) : Langage de modélisation graphique standardisé, utilisé pour représenter les composants, processus et relations dans un système logiciel.
+P0093	[Heading 1]	INTRODUCTION GÉNÉRALE
+P0095	[Heading 2]	1. Contexte général
+P0096	[Normal]	La transformation numérique touche aujourd'hui tous les secteurs d'activité, y compris les services d'utilité publique longtemps restés en marge des innovations technologiques. En Afrique subsaharienne, et particulièrement au Togo, le secteur de l'énergie électrique connaît une profonde mutation : la généralisation des compteurs prépayés Cash Power par la Compagnie Énergie Électrique du Togo (CEET) représente une avancée majeure dans la gestion de la consommation énergétique des ménages et des entreprises.
+P0097	[Normal]	Cependant, si la technologie des compteurs prépayés permet une meilleure maîtrise de la facturation de l'électricité, elle génère un nouveau défi de taille pour les abonnés : la gestion proactive du solde. Contrairement à un abonnement postpayé où la facturation intervient a posteriori, le système prépayé exige une surveillance active et régulière du crédit disponible, sous peine d'une coupure immédiate et intempestive de l'alimentation électrique.
+P0098	[Normal]	Dans ce contexte, il devient impératif de doter les abonnés d'outils numériques modernes et accessibles permettant une gestion intelligente, proactive et simplifiée de leur consommation électrique. La convergence du taux d'adoption des smartphones en forte progression au Togo, de l'explosion de l'utilisation du Mobile Money avec TMoney et Flooz, et de la pénétration massive des compteurs prépayés CEET crée une opportunité technologique unique et un besoin social clairement identifié.
+P0099	[Heading 2]	2. Problématique
+P0100	[Normal]	Dans la gestion quotidienne des compteurs d'électricité prépayés Cash Power au Togo, plusieurs problèmes récurrents et aux conséquences économiques réelles sont régulièrement observés :
+P0101	[List Paragraph]	L'absence de tout système d'alerte natif intégré au compteur ou au contrat CEET pour prévenir l'abonné de l'épuisement imminent de son crédit électrique ;
+P0102	[List Paragraph]	Des coupures d'électricité imprévues et brutales, souvent survenant la nuit ou en heure de pointe professionnelle, causant des pertes économiques (aliments réfrigérés, production artisanale interrompue) et un inconfort social majeur ;
+P0103	[List Paragraph]	La complexité et la perte de temps inhérentes au parcours d'achat d'une recharge : déplacement obligatoire en agence CEET ou chez un revendeur agréé, aux horaires limités, suivi d'une saisie manuelle fastidieuse et propice aux erreurs d'un jeton à 20 chiffres ;
+P0104	[List Paragraph]	L'absence totale de visibilité sur la consommation quotidienne, rendant impossible toute optimisation budgétaire ou toute économie d'énergie pour les ménages à revenus modestes ou irréguliers.
+P0106	[Normal]	De quelle manière les technologies mobiles modernes peuvent-elles permettre aux abonnés de la CEET de gérer intelligemment et de manière proactive leur consommation d'électricité prépayée Cash Power, en éliminant les coupures imprévues et en simplifiant radicalement le processus de recharge ?
+P0107	[Heading 2]	3. Solution proposée
+P0108	[Normal]	Ce projet propose de créer CEET-CONNECT, une application mobile dédiée à la gestion complète des compteurs prépayés Cash Power. L'idée centrale est d'offrir à chaque abonné un tableau de bord numérique personnel, clair et accessible, structuré autour de trois fonctionnalités piliers :
+P0109	[List Paragraph]	L'Abonné consulte son solde Cash Power en temps réel et visualise immédiatement le nombre de jours d'autonomie restants calculés par l'algorithme prédictif de l'application.
+P0110	[List Paragraph]	L'application lui envoie une alerte SMS proactive dès que son solde passe sous un seuil prédéfini, l'informant avant toute coupure et lui laissant le temps d'agir.
+P0111	[List Paragraph]	L'Abonné achète sa recharge directement depuis l'application via TMoney ou Flooz en quelques secondes. Le jeton à 20 chiffres est généré et affiché instantanément, prêt à être saisi sur son compteur.
+P0113	[Normal]	Techniquement, l'application repose sur une architecture moderne, économique et scalable :
+P0114	[List Paragraph]	Flutter (Google) pour le développement cross-platform Android et iOS depuis un unique code source ;
+P0115	[List Paragraph]	Supabase comme backend-as-a-service assurant la base de données PostgreSQL, l'authentification, les API temps réel et les notifications push.
+P0116	[Heading 2]	4. Délimitation du document
+P0117	[Normal]	Ce mémoire présente toutes les étapes ayant conduit à la réalisation de CEET-CONNECT, en suivant une progression logique et structurée :
+P0118	[List Paragraph]	Chapitre 1 — Présentation du cadre de formation : présentation de l'iPNet IIT et de son environnement académique.
+P0119	[List Paragraph]	Chapitre 2 — Étude préalable du projet : analyse du contexte, critique de l'existant, objectifs, choix techniques, évaluation financière et planning.
+P0120	[List Paragraph]	Chapitre 3 — Analyse et conception : modélisation UML, diagrammes de cas d'utilisation, de séquences, de classes et descriptions textuelles.
+P0121	[List Paragraph]	Chapitre 4 — Réalisation : ressources matérielles et logicielles, scripts SQL, extraits de code Flutter et Supabase.
+P0122	[List Paragraph]	Chapitre 5 — Guide de déploiement et d'exploitation : installation de l'environnement et mise en production.
+P0123	[List Paragraph]	Chapitre 6 — Guide d'utilisation : parcours utilisateur complet pour les trois acteurs du système.
+P0127	[Normal]	CHAPITRE 1 : PRÉSENTATION DU CADRE DE FORMATION
+P0129	[Normal]	────────────────────────────────────────
+P0131	[Heading 2]	1. Historique
+P0132	[Normal]	La société IPNET EXPERTS SA a été créée en juin 2003 comme intégrateur de solutions informatiques spécialisé notamment en sécurité informatique, opérant dans plusieurs pays d'Afrique de l'Ouest et Centrale.
+P0133	[Normal]	Dans la continuité de ses activités, l'iPNet Next Generation Institute of Technology a été officiellement créé en octobre 2016 en tant que grande école d'informatique et de gestion de projets. L'établissement s'est donné pour mission de proposer une formation pratique et professionnelle, avec des travaux pratiques et des projets réels, aussi bien au Togo qu'à l'international.
+P0134	[Normal]	L'école a ouvert ses portes à Lomé en 2017. Elle est devenue un établissement privé d'enseignement supérieur spécialisé dans l'informatique, la gestion de projets, l'électrotechnique et les énergies renouvelables.
+P0135	[Normal]	L'école a développé une pédagogie unique mêlant cours théoriques, travaux pratiques et projets professionnels, avec des partenariats pour des certifications internationales (Oracle, Cisco, Microsoft, etc.) et des collaborations avec des incubateurs de start-up high-tech.
+P0136	[Normal]	Depuis sa création, l'iPNet IIT a connu une croissance remarquable : passant de 24 étudiants en 2017 à environ 500 en 2024, avec une ambition d'atteindre 1 400 étudiants en 2027. L'établissement est reconnu pour son innovation, ayant reçu la « Palme Internationale de l'Université la plus Innovante du Togo » en 2022 ainsi que le « Prix Africain du Mérite et de l'Excellence » au Rwanda la même année.
+P0138	[Normal]	Localisation :
+P0139	[List Paragraph]	AGBALÉPÉDO LOSSOSSIMÈ, 05 BP 507, LOMÉ, TOGO
+P0140	[List Paragraph]	Téléphone : +228 22 51 77 77 / 22 51 81 81
+P0141	[List Paragraph]	Mobile : +228 99 31 07 21 / 92 46 13 42
+P0142	[List Paragraph]	Site Web : www.ipnetinstitute.com — Email : ipnet@ipnetinstitute.com
+P0143	[Heading 2]	2. Objectifs
+P0144	[Normal]	L'iPNet IIT s'est fixé pour objectif principal de former des diplômés rompus à la résolution des problèmes concrets du monde professionnel. L'établissement offre aux inscrits une formation leur permettant de s'entraîner sur un réseau informatique grandeur nature, de connecter les étudiants aux entreprises à travers les Journées Portes Ouvertes Projets Étudiants (JPOPE) organisées chaque année, et d'inspirer de futurs entrepreneurs capables de concevoir des solutions technologiques adaptées aux réalités africaines.
+P0145	[Heading 2]	3. Formations offertes
+P0146	[Normal]	L'iPNet IIT propose une variété de formations à temps plein, sur une durée de trois ans répartis en six (6) semestres, menant à l'obtention d'une licence professionnelle. Des cours du soir sont également offerts. Le cycle long comprend huit (8) filières principales dont :
+P0147	[List Paragraph]	Licence Génie Logiciel — filière dans laquelle s'inscrit le présent mémoire ;
+P0148	[List Paragraph]	Licence Cyber-Sécurité ;
+P0149	[List Paragraph]	Licence Réseaux, Systèmes & Sécurité ;
+P0150	[List Paragraph]	Licence Développement Web & Mobile ;
+P0151	[List Paragraph]	Licence Webdesign, Infographie et Multimédia ;
+P0152	[List Paragraph]	Licence Informatique et Gestion ;
+P0153	[List Paragraph]	Licence Intégré Mathématiques et Informatique ;
+P0154	[List Paragraph]	Licence Génie Électrotechnique & Énergies Renouvelables.
+P0156	[Normal]	Au niveau Master, l'iPNet IIT offre notamment : Master Génie Logiciel, Master Réseaux Systèmes & Sécurité, Master Cyber-Sécurité, Master Intelligence Artificielle et MBA Gouvernance Audit et Sécurité des Systèmes Informatiques.
+P0160	[Normal]	CHAPITRE 2 : ÉTUDE PRÉALABLE DU PROJET
+P0162	[Normal]	────────────────────────────────────────
+P0164	[Heading 2]	Introduction
+P0165	[Normal]	Ce chapitre a pour objectif de présenter le projet CEET-CONNECT dans sa globalité. Il expose la problématique à laquelle il répond, propose une étude critique de l'existant, décrit les technologies retenues, procède à une estimation financière rigoureuse et présente le planning de réalisation.
+P0166	[Heading 2]	2.1. Présentation du projet
+P0167	[Normal]	Aujourd'hui au Togo, plus de 380 000 ménages et entreprises sont abonnés au réseau prépayé Cash Power de la CEET. Ces abonnés rechargent régulièrement leurs compteurs électriques en achetant des jetons à 20 chiffres auprès d'agences ou de revendeurs agréés. Ce système, bien qu'efficace sur le plan de la gestion tarifaire, souffre d'une lacune fondamentale : l'absence totale d'outils numériques permettant à l'abonné de suivre son solde, d'anticiper les coupures et d'effectuer ses recharges sans déplacement.
+P0168	[Normal]	Gérer son compteur Cash Power manuellement — appels à des voisins pour vérifier le solde, déplacements fréquents en agence aux horaires contraints, retenue et saisie d'un jeton à 20 chiffres — représente une source de stress et de perte de temps considérable, surtout pour les foyers gérant plusieurs compteurs (domicile, commerce, location).
+P0169	[Normal]	CEET-CONNECT propose une solution numérique centralisée et mobile pour transformer radicalement cette expérience. L'application est conçue pour trois profils d'acteurs distincts :
+P0170	[List Paragraph]	L'Abonné/Utilisateur suit son solde, visualise son autonomie restante et achète ses recharges via Mobile Money depuis son smartphone.
+P0171	[List Paragraph]	L'Administrateur système gère la plateforme, les utilisateurs, les compteurs et les transactions depuis un back-office sécurisé.
+P0172	[List Paragraph]	L'Agent CEET traite les demandes de support, valide les transactions en anomalie et assure la liaison avec les systèmes CEET.
+P0173	[Heading 2]	2.2. Problématique
+P0174	[Normal]	Le secteur de la distribution d'électricité prépayée au Togo fait face à une gestion quotidienne de plus en plus complexe, due au nombre croissant d'abonnés et à l'absence criante d'outils numériques dédiés. Les méthodes actuelles (déplacements en agence, appels, mémorisation des jetons) montrent très vite leurs limites.
+P0176	[Normal]	La problématique centrale de ce mémoire est la suivante :
+P0177	[Normal]	Comment concevoir une application mobile intelligente permettant aux abonnés de la CEET de gérer proactivement leurs compteurs Cash Power, d'éliminer les coupures d'électricité imprévues et de simplifier radicalement le processus de recharge via les outils de Mobile Money disponibles au Togo ?
+P0179	[Normal]	L'analyse du terrain a mis en lumière les difficultés suivantes :
+P0180	[List Paragraph]	Absence de tout mécanisme d'alerte natif informant l'abonné de l'épuisement imminent de son crédit ;
+P0181	[List Paragraph]	Coupures d'électricité brutales et imprévues causant des pertes économiques réelles ;
+P0182	[List Paragraph]	Processus d'achat long et contraignant (déplacement, horaires limités, saisie manuelle du jeton) ;
+P0183	[List Paragraph]	Aucune visibilité sur la consommation quotidienne ou hebdomadaire ;
+P0184	[List Paragraph]	Impossibilité de gérer plusieurs compteurs depuis une interface unique ;
+P0185	[List Paragraph]	Communication inexistante entre l'abonné et la CEET pour les alertes de solde.
+P0186	[Heading 2]	2.3. Étude de l'existant
+P0187	[Heading 3]	2.3.1. Solutions traditionnelles
+P0188	[Normal]	Dans la grande majorité des ménages et PME togolais, la gestion du compteur Cash Power repose encore sur des pratiques informelles et entièrement manuelles :
+P0189	[List Paragraph]	Le solde du compteur n'est connu que par une observation physique du compteur, nécessitant de se déplacer jusqu'à l'appareil ;
+P0190	[List Paragraph]	L'achat de recharge implique un déplacement physique en agence CEET ou chez un revendeur agréé, disponible uniquement en journée (8h-17h en semaine) ;
+P0191	[List Paragraph]	Le jeton à 20 chiffres est récupéré sur un ticket physique, conservé sur papier ou mémorisé, et doit être saisi manuellement chiffre par chiffre sur le clavier du compteur ;
+P0192	[List Paragraph]	Aucune base de données personnelle n'est disponible pour suivre l'historique des recharges, les montants dépensés ou la vitesse de consommation ;
+P0193	[List Paragraph]	La gestion de plusieurs compteurs (domicile + commerce) est totalement décentralisée et sans outil de coordination.
+P0195	[Normal]	Scénario courant : un chef de famille constate que l'électricité est coupée à 22h. Il doit attendre le lendemain matin pour se déplacer en agence CEET, faire la queue, payer et récupérer le jeton. Sa famille a passé une nuit sans électricité. Ce scénario se répète plusieurs fois par mois pour des centaines de milliers de foyers togolais.
+P0196	[Heading 3]	2.3.2. Solutions numériques existantes
+P0197	[Normal]	2.3.2.1. Applications Mobile Money natives (TMoney / Flooz)
+P0198	[Normal]	Les applications mobiles de TMoney (Togocom) et de Flooz (Moov Africa) proposent, parmi leurs nombreuses fonctionnalités, la possibilité d'acheter des recharges Cash Power. Bien que pratiques pour le paiement, elles présentent des limites importantes dans le contexte de CEET-CONNECT :
+P0199	[List Paragraph]	Absence totale de suivi du solde Cash Power de l'abonné ;
+P0200	[List Paragraph]	Aucune fonctionnalité d'alerte proactive de solde bas ;
+P0201	[List Paragraph]	Pas d'historique de consommation ni d'estimation de l'autonomie restante ;
+P0202	[List Paragraph]	Impossible de gérer plusieurs compteurs depuis l'interface ;
+P0203	[List Paragraph]	La recharge est une fonctionnalité parmi des dizaines d'autres, noyée dans une interface généraliste.
+P0204	[Normal]	2.3.2.2. Portail client CEET (site web)
+P0205	[Normal]	La CEET dispose d'un portail web permettant la consultation de certaines informations de compte. Ses limitations sont toutefois nombreuses :
+P0206	[List Paragraph]	Interface non optimisée pour mobile, difficile d'utilisation sur smartphone ;
+P0207	[List Paragraph]	Aucune notification ou alerte push/SMS intégrée ;
+P0208	[List Paragraph]	Pas d'intégration native avec les systèmes Mobile Money pour la recharge directe ;
+P0209	[List Paragraph]	Informations souvent non temps réel et nécessitant une mise à jour manuelle.
+P0210	[Normal]	2.3.2.3. Solutions internationales
+P0211	[Normal]	Des solutions comme PowerVault (Afrique du Sud) ou des applications génériques de gestion de consommation énergétique existent à l'international, mais elles sont inadaptées au contexte togolais car :
+P0212	[List Paragraph]	Non intégrées à l'écosystème CEET ni aux systèmes Mobile Money locaux (TMoney, Flooz) ;
+P0213	[List Paragraph]	Interfaces en anglais, non localisées pour le marché francophone togolais ;
+P0214	[List Paragraph]	Coûts d'abonnement prohibitifs pour le marché local ;
+P0215	[List Paragraph]	Absence de support technique local.
+P0216	[Heading 2]	2.4. Critique de l'existant
+P0217	[Heading 3]	2.4.1. Solutions traditionnelles — Limites
+P0218	[List Paragraph]	Risque élevé de coupures imprévues dues à un manque de visibilité sur le solde ;
+P0219	[List Paragraph]	Perte de temps considérable liée aux déplacements en agence et à la saisie manuelle du jeton ;
+P0220	[List Paragraph]	Impossible de gérer plusieurs compteurs efficacement depuis une interface unique ;
+P0221	[List Paragraph]	Aucune traçabilité des dépenses électriques pour un suivi budgétaire des ménages.
+P0222	[Heading 3]	2.4.2. Solutions numériques — Limites
+P0223	[List Paragraph]	Les applications Mobile Money ne sont pas spécialisées et manquent des fonctionnalités de suivi et d'alerte ;
+P0224	[List Paragraph]	Le portail CEET web n'est pas mobile-first et sans intégration de paiement en temps réel ;
+P0225	[List Paragraph]	Les solutions internationales sont inadaptées au contexte togolais, aux systèmes locaux et aux contraintes économiques.
+P0226	[Heading 3]	2.4.3. Opportunité pour le projet
+P0227	[Normal]	Ces lacunes convergentes ouvrent la voie au développement de CEET-CONNECT, une application spécialisée, conçue pour le marché togolais avec :
+P0228	[List Paragraph]	Une intégration native avec l'écosystème CEET Cash Power et les API Mobile Money locales ;
+P0229	[List Paragraph]	Un algorithme prédictif unique d'estimation de l'autonomie restante en jours ;
+P0230	[List Paragraph]	Un système d'alertes SMS proactives intégré avant toute coupure ;
+P0231	[List Paragraph]	Une interface mobile-first ultra-simple, accessible au grand public togolais ;
+P0232	[List Paragraph]	Un coût d'utilisation nul pour l'abonné en version de base (modèle Freemium).
+P0233	[Heading 2]	2.5. Objectifs du projet
+P0234	[Heading 3]	2.5.1. Objectif général
+P0235	[Normal]	L'objectif principal est de concevoir et développer une application mobile intelligente permettant aux abonnés de la CEET de gérer proactivement et de manière entièrement numérique leurs compteurs d'électricité prépayés Cash Power, en éliminant les coupures imprévues et en simplifiant le processus de recharge via Mobile Money.
+P0236	[Heading 3]	2.5.2. Objectifs spécifiques
+P0237	[List Paragraph]	Permettre la consultation du solde Cash Power d'un ou plusieurs compteurs en temps réel depuis l'application mobile ;
+P0238	[List Paragraph]	Développer un algorithme prédictif d'estimation de l'autonomie restante exprimée en nombre de jours ;
+P0239	[List Paragraph]	Mettre en place un système d'alertes SMS et push proactives avant l'épuisement du crédit électrique ;
+P0240	[List Paragraph]	Intégrer les passerelles de paiement TMoney et Flooz pour l'achat instantané de recharges Cash Power depuis l'application ;
+P0241	[List Paragraph]	Générer et afficher le jeton à 20 chiffres immédiatement après chaque transaction de recharge ;
+P0242	[List Paragraph]	Permettre la gestion de plusieurs compteurs depuis un tableau de bord unique par utilisateur ;
+P0243	[List Paragraph]	Fournir un historique détaillé des recharges et des statistiques de consommation par compteur ;
+P0244	[List Paragraph]	Implémenter un back-office Administrateur pour la gestion globale de la plateforme et des utilisateurs.
+P0245	[Heading 2]	2.6. Propositions de solutions
+P0246	[Normal]	La solution proposée s'articule autour de trois acteurs principaux, chacun disposant de fonctionnalités dédiées :
+P0248	[Normal]	Pour l'Abonné / Utilisateur :
+P0249	[List Paragraph]	Inscription et authentification sécurisée via email + code OTP ;
+P0250	[List Paragraph]	Enregistrement et gestion de ses compteurs Cash Power ;
+P0251	[List Paragraph]	Consultation du solde en temps réel et de l'autonomie restante en jours ;
+P0252	[List Paragraph]	Configuration des seuils d'alerte SMS personnalisés par compteur ;
+P0253	[List Paragraph]	Achat de recharges via TMoney ou Flooz et visualisation immédiate du jeton ;
+P0254	[List Paragraph]	Accès à l'historique des recharges et aux statistiques de consommation.
+P0256	[Normal]	Pour l'Administrateur :
+P0257	[List Paragraph]	Gestion complète des comptes utilisateurs (activation, suspension, suppression) ;
+P0258	[List Paragraph]	Supervision du tableau de bord global : transactions, alertes, statistiques ;
+P0259	[List Paragraph]	Gestion des paramètres système (tarifs, seuils, templates SMS) ;
+P0260	[List Paragraph]	Gestion des compteurs enregistrés et des associations utilisateurs/compteurs.
+P0262	[Normal]	Pour l'Agent CEET :
+P0263	[List Paragraph]	Traitement des tickets de support des abonnés ;
+P0264	[List Paragraph]	Validation manuelle des transactions en anomalie ou litigieuses ;
+P0265	[List Paragraph]	Consultation de l'historique des recharges pour résolution des incidents ;
+P0266	[List Paragraph]	Émission de jetons de compensation en cas d'erreur de transaction.
+P0267	[Heading 2]	2.7. Étude technique des solutions
+P0268	[Heading 3]	2.7.1. Méthodologie de conception logicielle
+P0269	[Normal]	Pour la réalisation de CEET-CONNECT, la méthodologie Agile a été adoptée avec le framework Scrum. Ce choix s'explique par sa capacité à favoriser une collaboration étroite avec les utilisateurs finaux (abonnés CEET testeurs), à intégrer facilement les retours en cours de développement et à permettre une adaptation rapide aux réalités et contraintes du terrain togolais.
+P0270	[Normal]	Le projet a été structuré autour de sprints de deux semaines, chacun visant à livrer un ensemble fonctionnel et testable. Les besoins ont été traduits en user stories, priorisées dans un backlog produit mis à jour à chaque itération.
+P0271	[Normal]	Les étapes clés du processus Scrum appliqué :
+P0272	[List Paragraph]	Planification (Sprint Planning) : identification des user stories prioritaires, élaboration du backlog et définition des objectifs du sprint en cours ;
+P0273	[List Paragraph]	Conception et développement : réalisation des fonctionnalités prévues avec des échanges réguliers entre le développeur, l'encadrant académique et les utilisateurs testeurs ;
+P0274	[List Paragraph]	Tests unitaires et fonctionnels : validation continue du bon fonctionnement de chaque module développé ;
+P0275	[List Paragraph]	Revue de sprint (Sprint Review) : présentation des livrables, collecte des retours et planification des améliorations pour le sprint suivant ;
+P0276	[List Paragraph]	Rétrospective : analyse des processus de travail pour améliorer continuellement la productivité et la qualité.
+P0277	[Heading 3]	2.7.2. Architecture
+P0278	[Normal]	La solution CEET-CONNECT repose sur une architecture client-serveur moderne à deux couches principales, particulièrement adaptée aux contraintes d'un projet de startup en phase de démarrage, car offrant d'excellentes performances à coût réduit.
+P0280	[Normal]	Couche de présentation (Frontend Mobile) :
+P0281	[List Paragraph]	Application mobile multiplateforme développée avec Flutter (Dart), déployée nativement sur Android et iOS depuis un unique code source. L'interface est conçue mobile-first, épurée et accessible au grand public togolais.
+P0283	[Normal]	Couche Backend-as-a-Service (Supabase) :
+P0284	[List Paragraph]	Base de données relationnelle PostgreSQL hébergée sur Supabase pour le stockage de toutes les données (utilisateurs, compteurs, transactions, jetons, alertes) ;
+P0285	[List Paragraph]	Authentification intégrée Supabase Auth avec support email/OTP, JWT et gestion des rôles ;
+P0286	[List Paragraph]	API auto-générées via PostgREST pour les opérations CRUD sécurisées ;
+P0287	[List Paragraph]	Row-Level Security (RLS) de PostgreSQL pour contrôler les accès aux données au niveau de chaque ligne ;
+P0288	[List Paragraph]	Supabase Realtime pour les abonnements aux changements de données en temps réel (mise à jour du solde) ;
+P0289	[List Paragraph]	Supabase Edge Functions (Deno) pour les logiques métier avancées : intégration Mobile Money, génération de jetons, envoi de SMS via AfricasTalking.
+P0290	[Heading 3]	2.7.3. Technologies
+P0291	[List Paragraph]	Flutter : Framework open-source de Google pour le développement d'applications mobiles multiplateformes (Android et iOS) à partir d'un seul code Dart. Performances natives, UI hautement personnalisable.
+P0292	[List Paragraph]	Dart : Langage de programmation orienté objet développé par Google, utilisé exclusivement avec Flutter. Syntaxe claire, typage fort, compilation ahead-of-time (AOT) pour d'excellentes performances.
+P0293	[List Paragraph]	Supabase : Plateforme open-source Backend-as-a-Service (BaaS) basée sur PostgreSQL. Offre authentification, base de données, API REST auto-générées, realtime et stockage fichiers.
+P0294	[List Paragraph]	PostgreSQL : Système de gestion de bases de données relationnelles open-source, puissant, extensible et conforme aux standards SQL. Utilisé par Supabase comme moteur de données principal.
+P0295	[List Paragraph]	AfricasTalking SMS API : Plateforme africaine d'envoi de SMS programmatiques, avec une excellente couverture du réseau togolais, utilisée pour les alertes SMS avant coupure.
+P0296	[List Paragraph]	TMoney / Flooz APIs : Interfaces de programmation des plateformes de Mobile Money de Togocom et Moov Africa, permettant les débits de compte et les paiements marchands intégrés.
+P0297	[Heading 2]	2.8. Évaluation financière du projet
+P0298	[Normal]	L'estimation financière présentée dans cette section repose sur les coûts des différentes étapes du projet, calculés à partir de points utilisateur (user points). Pour ce projet, 1 user point = 8 000 FCFA.
+P0300	[Normal]	Tableau 1 : Tableau de l'évaluation financière du projet CEET-CONNECT
+P0303	[Heading 2]	2.9. Planning prévisionnel de réalisation du projet
+P0304	[Normal]	Le planning prévisionnel ci-dessous présente les différentes étapes de réalisation du projet CEET-CONNECT, réparties sur une période allant de janvier à septembre 2026.
+P0306	[Normal]	Tableau 2 : Tableau du planning prévisionnel du projet CEET-CONNECT
+P0308	[Heading 2]	Conclusion
+P0309	[Normal]	Ce chapitre a posé les bases du projet CEET-CONNECT en exposant son contexte togolais, sa problématique précise et les limites criantes des méthodes et outils actuels. L'étude de l'existant a confirmé la pertinence et la nécessité d'une solution spécialisée. Le choix de Flutter et Supabase, l'évaluation financière à 2 528 000 FCFA et le planning sur 8 mois définissent une feuille de route réaliste et ambitieuse.
+P0313	[Normal]	CHAPITRE 3 : ANALYSE ET CONCEPTION
+P0315	[Normal]	────────────────────────────────────────
+P0317	[Heading 2]	Introduction
+P0318	[Normal]	Ce chapitre est centré sur l'étude approfondie du système CEET-CONNECT, de l'expression des besoins jusqu'à sa modélisation technique détaillée. Il présente les fonctionnalités attendues, les acteurs impliqués et leurs interactions, à travers des diagrammes UML décrits textuellement. Cette étape vise à poser les bases d'une conception claire, cohérente et évolutive.
+P0319	[Heading 2]	3.1. Présentation de la méthode d'analyse
+P0320	[Normal]	Dans le cadre de ce projet, la méthode d'analyse utilisée est la méthode orientée objet, reposant sur la modélisation des besoins à l'aide du langage UML (Unified Modeling Language). Cette méthode permet de représenter les différentes entités du système, leurs relations, les comportements attendus ainsi que les flux d'information entre les acteurs et le système.
+P0321	[Normal]	L'approche orientée objet facilite la transition entre l'analyse et la conception en assurant la cohérence entre les modèles et les éléments techniques. Elle permet de structurer les fonctionnalités autour des objets métier (Compteur, Transaction, Alerte, Jeton), ce qui correspond parfaitement aux besoins d'un système de gestion de compteurs prépayés.
+P0322	[Heading 2]	3.2. Présentation du langage d'analyse : UML
+P0323	[Normal]	Le langage d'analyse adopté est UML (Unified Modeling Language), langage de modélisation graphique standardisé créé par Grady Booch, Ivar Jacobson et James Rumbaugh. Utilisé pour spécifier, visualiser, construire et documenter les composantes d'un système logiciel, UML permet d'élaborer pour CEET-CONNECT les diagrammes suivants :
+P0324	[List Paragraph]	Diagramme de packages : pour organiser le système en modules fonctionnels et visualiser les dépendances ;
+P0325	[List Paragraph]	Diagramme de cas d'utilisation : pour identifier les fonctionnalités du système et les interactions des acteurs ;
+P0326	[List Paragraph]	Diagramme d'activités : pour modéliser les processus métier (inscription, recharge, alerte) ;
+P0327	[List Paragraph]	Diagramme de séquences : pour illustrer les interactions entre l'application Flutter et le backend Supabase ;
+P0328	[List Paragraph]	Diagramme de classes : pour représenter les entités du système, leurs attributs et leurs relations.
+P0329	[Heading 2]	3.3. Démarche méthodologique — Framework Scrum
+P0330	[Normal]	Pour mener à bien ce projet, le framework Scrum a été adopté. Le projet a été structuré autour de sprints de deux semaines, chacun visant à livrer un ensemble fonctionnel et testable. Les besoins ont été traduits en user stories priorisées dans un product backlog mis à jour à chaque itération.
+P0331	[Normal]	Les principales étapes du processus :
+P0332	[List Paragraph]	Analyse des besoins : identification des exigences à travers entretiens avec des abonnés CEET, observation terrain et analyse des pratiques actuelles à Lomé ;
+P0333	[List Paragraph]	Modélisation UML : représentation des entités, scénarios et interactions (cas d'utilisation, classes, séquences, activités) ;
+P0334	[List Paragraph]	Conception technique : définition de l'architecture Flutter/Supabase et choix des technologies complémentaires ;
+P0335	[List Paragraph]	Développement itératif : mise en œuvre des fonctionnalités par sprint avec intégration continue des retours utilisateurs ;
+P0336	[List Paragraph]	Tests et validation : vérification continue de la conformité, des performances et correction des anomalies ;
+P0337	[List Paragraph]	Déploiement et documentation : mise sur les stores et rédaction du guide utilisateur et de la documentation technique.
+P0338	[Heading 2]	3.4. Étude détaillée du projet
+P0339	[Heading 3]	3.4.1. Outil de modélisation : draw.io
+P0340	[Normal]	Pour la modélisation, l'outil draw.io (diagrams.net) a été utilisé. Gratuit, accessible en ligne et disponible hors ligne, il a permis de créer tous les diagrammes UML de manière claire et intuitive. Son interface simple et ses nombreuses bibliothèques de formes ont facilité la conception et la communication visuelle du système.
+P0341	[Heading 3]	3.4.2. Description des acteurs du système
+P0342	[Normal]	Tableau 3 : Description textuelle des acteurs de CEET-CONNECT
+P0345	[Heading 3]	3.4.3. Diagramme de contexte — Description textuelle
+P0346	[Normal]	Le diagramme de contexte de CEET-CONNECT positionne l'application au centre d'un écosystème d'interactions avec ses acteurs et systèmes externes. L'application reçoit des requêtes de l'Abonné (consultation de solde, achat de recharge), de l'Administrateur (gestion système) et de l'Agent CEET (support). Elle interagit avec les systèmes externes suivants : l'API CEET pour la lecture des soldes de compteur, les APIs TMoney et Flooz pour les transactions Mobile Money, et la gateway AfricasTalking pour l'envoi des SMS d'alerte.
+P0347	[Heading 3]	3.4.4. Diagramme de packages — Description textuelle
+P0348	[Normal]	L'architecture modulaire de CEET-CONNECT est organisée en six packages fonctionnels interdépendants :
+P0349	[List Paragraph]	Package Authentification : contient les entités Utilisateur, Role et Session. Point d'entrée de tous les autres packages, il gère l'identification et les droits d'accès.
+P0350	[List Paragraph]	Package Compteur : cœur du système, avec les entités Compteur, SoldeCompteur et HistoriqueRecharge. Il est utilisé par les packages Alerte et Transaction.
+P0351	[List Paragraph]	Package Transaction : gère les entités Transaction, Recharge et Jeton. Il utilise les données du Compteur et du package Paiement.
+P0352	[List Paragraph]	Package Paiement : regroupe les entités PaiementMobileMoney, PasserellePayment (TMoney, Flooz) et StatutPaiement. Interface avec les systèmes externes de Mobile Money.
+P0353	[List Paragraph]	Package Alerte : contient les entités Alerte, SeuilAlerte et NotificationSMS. Interagit avec le Compteur pour surveiller le solde et avec AfricasTalking pour l'envoi.
+P0354	[List Paragraph]	Package Administration : contient les entités GestionnaireUtilisateur, Statistiques et ConfigurationSysteme, accessibles uniquement par l'Administrateur et l'Agent CEET.
+P0355	[Heading 3]	3.4.5. Diagrammes de cas d'utilisation — Descriptions textuelles
+P0356	[Normal]	Les diagrammes de cas d'utilisation de CEET-CONNECT sont organisés par acteur.
+P0358	[Normal]	Tableau 4 : Tableau descriptif des cas d'utilisation par acteur
+P0361	[Heading 3]	3.4.6. Diagrammes d'activités — Descriptions textuelles
+P0362	[Normal]	Activité 1 : Inscription de l'Abonné
+P0363	[Normal]	L'abonné accède à l'écran d'inscription de l'application CEET-CONNECT. Il saisit son nom, prénom, numéro de téléphone, adresse email et mot de passe. L'application valide les champs (format email, force du mot de passe). Si les données sont valides, Supabase Auth crée le compte et envoie un code OTP par email. L'abonné saisit le code OTP reçu. Supabase vérifie la validité du code. Si valide, le compte est activé et l'abonné est redirigé vers son tableau de bord. Si le code est invalide ou expiré, l'abonné peut demander un renvoi du code.
+P0364	[Normal]	Activité 2 : Recharge Cash Power via Mobile Money
+P0365	[Normal]	L'abonné sélectionne le compteur à recharger depuis son tableau de bord. Il choisit le montant de recharge parmi les options prédéfinies (1 000, 2 000, 5 000, 10 000 FCFA) ou saisit un montant personnalisé. Il sélectionne le mode de paiement (TMoney ou Flooz). L'application lui demande de confirmer avec son numéro de téléphone Mobile Money. La Supabase Edge Function déclenche la transaction auprès de la passerelle (TMoney ou Flooz API). Si le paiement est accepté, l'Edge Function génère le jeton à 20 chiffres via l'API CEET et enregistre la transaction en base. Le jeton est affiché à l'écran et une notification push est envoyée. Si le paiement est refusé (solde insuffisant, timeout), un message d'erreur est affiché et aucune transaction n'est enregistrée.
+P0366	[Normal]	Activité 3 : Déclenchement d'une alerte SMS
+P0367	[Normal]	Supabase Realtime surveille en temps réel les valeurs de solde des compteurs enregistrés via un processus cron Edge Function planifié toutes les heures. Lorsqu'un solde passe sous le seuil configuré par l'abonné, la Edge Function déclenche l'envoi d'un SMS via l'API AfricasTalking au numéro de l'abonné, l'informant du niveau critique de son solde et lui rappelant de recharger. Une notification push est également envoyée si l'application est installée. L'événement est enregistré dans l'historique des alertes du compteur.
+P0368	[Heading 3]	3.4.7. Diagrammes de séquences — Descriptions textuelles
+P0369	[Normal]	Séquence 1 : Inscription et validation OTP
+P0370	[Normal]	L'Abonné soumet le formulaire d'inscription à l'application Flutter. Flutter appelle l'API Supabase Auth (signUp). Supabase Auth crée l'utilisateur avec le statut « non confirmé » et déclenche l'envoi d'un email OTP via le service email configuré. L'Abonné reçoit l'email, récupère le code OTP et le saisit dans l'application. Flutter appelle Supabase Auth (verifyOTP). Supabase vérifie le code, active le compte et retourne un JWT à Flutter. Flutter stocke le JWT et redirige l'Abonné vers le tableau de bord principal.
+P0371	[Normal]	Séquence 2 : Consultation du solde d'un compteur
+P0372	[Normal]	L'Abonné sélectionne un compteur dans son dashboard. L'application Flutter envoie une requête GET authentifiée à l'API PostgREST de Supabase (table `compteurs` avec le numéro de série du compteur). Supabase vérifie les RLS (l'utilisateur est bien propriétaire du compteur). La base PostgreSQL retourne les données du compteur (dernier solde connu, dernière date de mise à jour). Flutter affiche le solde et calcule l'autonomie estimée en jours à partir de l'algorithme de prédiction basé sur l'historique des recharges.
+P0373	[Normal]	Séquence 3 : Achat d'une recharge via TMoney
+P0374	[Normal]	L'Abonné initie une recharge : sélection du montant et choix de TMoney. Flutter envoie la requête à la Supabase Edge Function `initiate-recharge`. L'Edge Function appelle l'API TMoney avec les paramètres de la transaction (montant, numéro de compte TMoney de l'abonné). TMoney débite le compte et retourne un code de confirmation de transaction. L'Edge Function génère ensuite le jeton à 20 chiffres via l'API CEET. Elle enregistre la transaction complète (montant, statut, jeton, horodatage) dans la table `transactions` de PostgreSQL. Elle retourne le jeton à Flutter. Flutter affiche le jeton à l'écran avec un bouton de copie.
+P0375	[Normal]	Séquence 4 : Envoi d'une alerte SMS de solde bas
+P0376	[Normal]	La Supabase Edge Function `check-soldes` s'exécute selon le cron planifié (toutes les heures). Elle interroge la table `compteurs` en jointure avec `alertes` pour identifier les compteurs dont le solde est inférieur au seuil configuré et dont une alerte n'a pas déjà été envoyée dans les dernières 24 heures. Pour chaque compteur en alerte, l'Edge Function appelle l'API AfricasTalking SMS avec le message d'alerte et le numéro de l'abonné. AfricasTalking envoie le SMS et retourne un rapport de livraison. L'Edge Function met à jour l'horodatage de la dernière alerte envoyée pour éviter les doublons.
+P0377	[Heading 3]	3.4.8. Diagramme de classes — Description textuelle
+P0378	[Normal]	Le diagramme de classes de CEET-CONNECT s'organise autour de sept entités principales :
+P0379	[List Paragraph]	Utilisateur : id (UUID), nom, prénom, email, téléphone, rôle (ABONNE | ADMIN | AGENT), statut_compte, date_création. Relation : un Utilisateur possède zéro ou plusieurs Compteurs.
+P0380	[List Paragraph]	Compteur : id (UUID), numéro_série (unique, identifiant CEET), nom_affiché, solde_actuel, dernière_màj_solde, autonomie_estimée_jours, statut (ACTIF | INACTIF), utilisateur_id (FK). Relation : un Compteur est associé à une Alerte et possède plusieurs Transactions.
+P0381	[List Paragraph]	Alerte : id (UUID), compteur_id (FK), seuil_alerte_fcfa, alertes_activées (boolean), dernier_sms_envoyé_at, canal (SMS | PUSH | LES_DEUX).
+P0382	[List Paragraph]	Transaction : id (UUID), compteur_id (FK), utilisateur_id (FK), montant_fcfa, mode_paiement (TMONEY | FLOOZ), statut (EN_ATTENTE | SUCCÈS | ÉCHEC), jeton_généré, référence_mobile_money, créé_at.
+P0383	[List Paragraph]	Jeton : id (UUID), transaction_id (FK), code_20_chiffres, statut (GÉNÉRÉ | UTILISÉ | EXPIRÉ), créé_at, expiré_at.
+P0384	[List Paragraph]	TicketSupport : id (UUID), utilisateur_id (FK), agent_id (FK nullable), titre, description, statut (OUVERT | EN_COURS | RÉSOLU | FERMÉ), priorité, créé_at, résolu_at.
+P0385	[List Paragraph]	ConfigurationSysteme : id (UUID), clé (string unique), valeur, description, modifié_par (UUID FK Utilisateur), modifié_at.
+P0386	[Heading 2]	Conclusion
+P0387	[Normal]	Ce chapitre a permis de traduire les besoins fonctionnels de CEET-CONNECT en une architecture logicielle claire, structurée et documentée. Grâce à la modélisation UML et aux descriptions textuelles détaillées, les rôles des trois acteurs, les flux du système et les entités de données ont été définis avec précision. Ces éléments constituent un socle fiable pour le développement, en limitant les ambiguïtés et en assurant la cohérence de la solution technique.
+P0391	[Normal]	CHAPITRE 4 : RÉALISATION
+P0393	[Normal]	────────────────────────────────────────
+P0395	[Heading 2]	Introduction
+P0396	[Normal]	Ce chapitre est consacré à la réalisation technique du projet CEET-CONNECT. Il expose les ressources matérielles et logicielles utilisées, l'architecture technique mise en place, les mesures de sécurité adoptées, ainsi que les scripts de création de la base de données PostgreSQL et des extraits de code source Flutter et Supabase illustrant les fonctionnalités clés du système.
+P0397	[Heading 2]	4.1. Réalisation
+P0398	[Heading 3]	4.1.1. Les matériels utilisés
+P0399	[Normal]	Tableau 4 : Tableau descriptif des matériels utilisés
+P0402	[Heading 3]	4.1.2. Les logiciels utilisés
+P0403	[Normal]	Tableau 5 : Tableau descriptif des logiciels utilisés
+P0406	[Heading 3]	4.1.3. Architecture matérielle et logicielle
+P0407	[Normal]	a. Architecture matérielle
+P0408	[Normal]	L'architecture de CEET-CONNECT repose sur deux niveaux distincts :
+P0409	[List Paragraph]	Clients mobiles : Les Abonnés accèdent à l'application CEET-CONNECT via leur smartphone Android ou iOS. L'Administrateur et les Agents CEET accèdent via l'interface web du back-office Supabase. Une connexion Internet (4G ou Wi-Fi) est requise pour les fonctionnalités en temps réel.
+P0410	[List Paragraph]	Infrastructure Cloud (Supabase) : L'ensemble du backend est hébergé sur les serveurs cloud de Supabase (AWS under the hood). La base de données PostgreSQL, les Edge Functions Deno, les API PostgREST et le système d'authentification sont tous gérés par Supabase, éliminant le besoin d'un serveur dédié propre et réduisant drastiquement les coûts d'infrastructure.
+P0411	[Normal]	b. Architecture logicielle
+P0412	[Normal]	CEET-CONNECT repose sur une architecture à deux couches majeures :
+P0413	[Normal]	Couche de présentation — Flutter :
+P0414	[List Paragraph]	L'application Flutter est structurée selon le pattern BLoC (Business Logic Component), séparant clairement la logique métier de l'interface utilisateur ;
+P0415	[List Paragraph]	Les écrans (Widgets) communiquent avec les BLoC via des événements et des états ;
+P0416	[List Paragraph]	Les services Dart encapsulent les appels à l'API Supabase (auth, database, realtime) ;
+P0417	[List Paragraph]	Le package supabase_flutter assure l'intégration native entre Flutter et Supabase.
+P0419	[Normal]	Couche Backend — Supabase :
+P0420	[List Paragraph]	Tables PostgreSQL avec RLS (Row-Level Security) pour sécuriser l'accès aux données ;
+P0421	[List Paragraph]	Supabase Auth avec JWT pour l'authentification et la gestion des sessions ;
+P0422	[List Paragraph]	PostgREST auto-génère les API REST depuis le schéma PostgreSQL ;
+P0423	[List Paragraph]	Supabase Realtime pour les mises à jour en temps réel des soldes ;
+P0424	[List Paragraph]	Supabase Edge Functions (Deno/TypeScript) pour les intégrations Mobile Money, la génération des jetons et l'envoi des SMS.
+P0425	[Heading 3]	4.1.4. Sécurité des applications
+P0426	[Normal]	La sécurité est un aspect fondamental pour CEET-CONNECT, application manipulant des données financières et personnelles sensibles. Plusieurs mécanismes ont été intégrés :
+P0427	[List Paragraph]	Authentification et autorisation : Supabase Auth génère des JWT signés avec des clés secrètes. Chaque requête API inclut le JWT dans le header Authorization. Les policies RLS de PostgreSQL vérifient le JWT pour autoriser ou refuser chaque opération au niveau de la ligne de données.
+P0428	[List Paragraph]	Chiffrement des mots de passe : Supabase Auth chiffre les mots de passe via bcrypt avec salt automatique avant stockage. Aucun mot de passe en clair n'est jamais stocké en base de données.
+P0429	[List Paragraph]	Communication sécurisée : Tous les échanges entre l'application Flutter et Supabase se font exclusivement via HTTPS/TLS 1.3, garantissant la confidentialité et l'intégrité des données en transit.
+P0430	[List Paragraph]	Row-Level Security (RLS) : Chaque table PostgreSQL est protégée par des policies RLS. Un abonné ne peut accéder qu'à ses propres compteurs, transactions et alertes. Les données d'autres utilisateurs sont complètement invisibles.
+P0431	[List Paragraph]	Gestion des secrets : Les clés API Mobile Money (TMoney, Flooz) et AfricasTalking sont stockées comme variables d'environnement sécurisées dans Supabase Edge Functions, jamais exposées côté client Flutter.
+P0432	[List Paragraph]	Protection CORS : Les Edge Functions Supabase sont configurées avec des policies CORS strictes n'autorisant que les origines légitimes de l'application.
+P0433	[Heading 2]	4.2. Scripts de création de la base de données
+P0434	[Normal]	La solution repose sur une base de données PostgreSQL hébergée sur Supabase, dont la structure est définie par des scripts de migration SQL. Voici les extraits principaux :
+P0436	[Normal]	Script 1 : Création de la table utilisateurs et gestion des rôles
+P0437	[Normal]	-- Création du type ENUM pour les rôles utilisateur CREATE TYPE user_role AS ENUM ('ABONNE', 'ADMIN', 'AGENT_CEET');  -- Création du type ENUM pour le statut du compte CREATE TYPE account_status AS ENUM ('ACTIF', 'SUSPENDU', 'EN_ATTENTE');  -- Table des utilisateurs (extension de auth.users de Supabase) CREATE TABLE public.utilisateurs (     id          UUID PRIMARY KEY REFERENCES auth.users(id) ON DELETE CASCADE,     nom         VARCHAR(100) NOT NULL,     prenom      VARCHAR(100) NOT NULL,     telephone   VARCHAR(20) UNIQUE,     role        user_role NOT NULL DEFAULT 'ABONNE',     statut      account_status NOT NULL DEFAULT 'EN_ATTENTE',     created_at  TIMESTAMPTZ DEFAULT NOW(),     updated_at  TIMESTAMPTZ DEFAULT NOW() );  -- RLS : activation de la sécurité au niveau ligne ALTER TABLE public.utilisateurs ENABLE ROW LEVEL SECURITY;  -- Policy : un utilisateur ne voit que son propre profil CREATE POLICY "Utilisateur voit son propre profil"     ON public.utilisateurs FOR SELECT     USING (auth.uid() = id);  -- Policy : Admin voit tous les profils CREATE POLICY "Admin voit tous les profils"     ON public.utilisateurs FOR SELECT     USING (         EXISTS (             SELECT 1 FROM public.utilisateurs u             WHERE u.id = auth.uid() AND u.role = 'ADMIN'         )     );
+P0439	[Normal]	Script 2 : Création des tables compteurs et alertes
+P0440	[Normal]	-- Création du type ENUM pour le statut du compteur CREATE TYPE compteur_status AS ENUM ('ACTIF', 'INACTIF', 'EN_PANNE');  -- Table des compteurs Cash Power enregistrés CREATE TABLE public.compteurs (     id                      UUID PRIMARY KEY DEFAULT gen_random_uuid(),     utilisateur_id          UUID NOT NULL REFERENCES public.utilisateurs(id) ON DELETE CASCADE,     numero_serie            VARCHAR(50) UNIQUE NOT NULL,     nom_affiche             VARCHAR(100) DEFAULT 'Mon Compteur',     solde_actuel_fcfa       DECIMAL(10,2) DEFAULT 0.00,     autonomie_estimee_jours INTEGER DEFAULT 0,     derniere_maj_solde      TIMESTAMPTZ DEFAULT NOW(),     statut                  compteur_status DEFAULT 'ACTIF',     created_at              TIMESTAMPTZ DEFAULT NOW() );  -- RLS : un abonné ne voit que ses propres compteurs ALTER TABLE public.compteurs ENABLE ROW LEVEL SECURITY;  CREATE POLICY "Abonné gère ses compteurs"     ON public.compteurs FOR ALL     USING (auth.uid() = utilisateur_id);  -- Table des alertes de solde bas par compteur CREATE TABLE public.alertes (     id                      UUID PRIMARY KEY DEFAULT gen_random_uuid(),     compteur_id             UUID UNIQUE NOT NULL REFERENCES public.compteurs(id) ON DELETE CASCADE,     seuil_alerte_fcfa       DECIMAL(10,2) NOT NULL DEFAULT 2000.00,     alertes_activees        BOOLEAN DEFAULT TRUE,     canal_alerte            VARCHAR(20) DEFAULT 'SMS_ET_PUSH',     dernier_sms_envoye_at   TIMESTAMPTZ,     created_at              TIMESTAMPTZ DEFAULT NOW() );  ALTER TABLE public.alertes ENABLE ROW LEVEL SECURITY;  CREATE POLICY "Abonné gère ses alertes via ses compteurs"     ON public.alertes FOR ALL     USING (         EXISTS (             SELECT 1 FROM public.compteurs c             WHERE c.id = compteur_id AND c.utilisateur_id = auth.uid()         )     );
+P0442	[Normal]	Script 3 : Création des tables transactions et jetons
+P0443	[Normal]	-- Types ENUM pour les transactions CREATE TYPE payment_mode AS ENUM ('TMONEY', 'FLOOZ'); CREATE TYPE transaction_status AS ENUM ('EN_ATTENTE', 'SUCCES', 'ECHEC', 'ANNULEE'); CREATE TYPE jeton_status AS ENUM ('GENERE', 'UTILISE', 'EXPIRE');  -- Table des transactions de recharge CREATE TABLE public.transactions (     id                      UUID PRIMARY KEY DEFAULT gen_random_uuid(),     compteur_id             UUID NOT NULL REFERENCES public.compteurs(id),     utilisateur_id          UUID NOT NULL REFERENCES public.utilisateurs(id),     montant_fcfa            DECIMAL(10,2) NOT NULL CHECK (montant_fcfa >= 500),     mode_paiement           payment_mode NOT NULL,     statut                  transaction_status DEFAULT 'EN_ATTENTE',     reference_mobile_money  VARCHAR(100),     created_at              TIMESTAMPTZ DEFAULT NOW(),     completed_at            TIMESTAMPTZ );  -- Table des jetons Cash Power générés CREATE TABLE public.jetons (     id              UUID PRIMARY KEY DEFAULT gen_random_uuid(),     transaction_id  UUID UNIQUE NOT NULL REFERENCES public.transactions(id),     code_20_chiffres VARCHAR(20) NOT NULL,     statut          jeton_status DEFAULT 'GENERE',     created_at      TIMESTAMPTZ DEFAULT NOW(),     expire_at       TIMESTAMPTZ DEFAULT NOW() + INTERVAL '72 hours' );  ALTER TABLE public.transactions ENABLE ROW LEVEL SECURITY; ALTER TABLE public.jetons ENABLE ROW LEVEL SECURITY;  -- Index pour les performances sur les requêtes fréquentes CREATE INDEX idx_transactions_utilisateur ON public.transactions(utilisateur_id, created_at DESC); CREATE INDEX idx_compteurs_utilisateur ON public.compteurs(utilisateur_id); CREATE INDEX idx_alertes_seuil ON public.alertes(seuil_alerte_fcfa) WHERE alertes_activees = TRUE;
+P0445	[Heading 2]	4.3. Codes sources des applications
+P0446	[Normal]	Extrait 1 : Service d'authentification Flutter (AuthService.dart)
+P0447	[Normal]	Ce service encapsule toutes les interactions avec Supabase Auth depuis l'application Flutter.
+P0448	[Normal]	import 'package:supabase_flutter/supabase_flutter.dart';  class AuthService {   final SupabaseClient _client = Supabase.instance.client;    // Inscription d'un nouvel abonné   Future<AuthResponse> signUp({     required String email,     required String password,     required String nom,     required String prenom,     required String telephone,   }) async {     final response = await _client.auth.signUp(       email: email,       password: password,       data: {'nom': nom, 'prenom': prenom, 'telephone': telephone},     );     if (response.user != null) {       await _client.from('utilisateurs').insert({         'id': response.user!.id,         'nom': nom,         'prenom': prenom,         'telephone': telephone,         'role': 'ABONNE',         'statut': 'EN_ATTENTE',       });     }     return response;   }    // Validation du code OTP reçu par email   Future<AuthResponse> verifyOTP({     required String email,     required String token,   }) async {     return await _client.auth.verifyOTP(       email: email,       token: token,       type: OtpType.email,     );   }    // Connexion d'un utilisateur existant   Future<AuthResponse> signIn({     required String email,     required String password,   }) async {     return await _client.auth.signInWithPassword(       email: email,       password: password,     );   }    // Déconnexion   Future<void> signOut() async {     await _client.auth.signOut();   }    // Récupération de l'utilisateur courant   User? get currentUser => _client.auth.currentUser; }
+P0450	[Normal]	Extrait 2 : Service de gestion des compteurs Flutter (CompteurService.dart)
+P0451	[Normal]	Ce service gère la récupération des soldes et l'algorithme d'estimation de l'autonomie restante.
+P0452	[Normal]	import 'package:supabase_flutter/supabase_flutter.dart'; import '../models/compteur_model.dart';  class CompteurService {   final SupabaseClient _client = Supabase.instance.client;    // Récupération de tous les compteurs de l'abonné connecté   Future<List<CompteurModel>> getMesCompteurs() async {     final userId = _client.auth.currentUser!.id;     final data = await _client         .from('compteurs')         .select('*, alertes(*)')         .eq('utilisateur_id', userId)         .order('created_at', ascending: false);     return (data as List).map((e) => CompteurModel.fromJson(e)).toList();   }    // Enregistrement d'un nouveau compteur   Future<void> ajouterCompteur({     required String numeroSerie,     required String nomAffiche,   }) async {     final userId = _client.auth.currentUser!.id;     final compteur = await _client.from('compteurs').insert({       'utilisateur_id': userId,       'numero_serie': numeroSerie,       'nom_affiche': nomAffiche,     }).select().single();      // Création de l'alerte par défaut (seuil 2000 FCFA)     await _client.from('alertes').insert({       'compteur_id': compteur['id'],       'seuil_alerte_fcfa': 2000.00,       'alertes_activees': true,     });   }    // Algorithme d'estimation de l'autonomie restante   int calculerAutonomieJours(double soldeActuel, List<Map> historique) {     if (historique.length < 2) return (soldeActuel / 1000).round();     // Calcul de la consommation quotidienne moyenne sur les 30 derniers jours     final now = DateTime.now();     final il30Jours = now.subtract(const Duration(days: 30));     final transactionsRecentes = historique.where((t) =>         DateTime.parse(t['created_at']).isAfter(il30Jours)).toList();     if (transactionsRecentes.isEmpty) return (soldeActuel / 500).round();     final totalDepense = transactionsRecentes.fold<double>(         0.0, (sum, t) => sum + (t['montant_fcfa'] as num).toDouble());     final consommationJournaliere = totalDepense / 30;     if (consommationJournaliere <= 0) return 999;     return (soldeActuel / consommationJournaliere).round();   } }
+P0454	[Normal]	Extrait 3 : Supabase Edge Function — Initiation d'une recharge Mobile Money
+P0455	[Normal]	Cette Edge Function Deno/TypeScript orchestre le processus de recharge : appel TMoney/Flooz, génération du jeton CEET et enregistrement en base de données.
+P0456	[Normal]	// supabase/functions/initiate-recharge/index.ts import { serve } from "https://deno.land/std@0.177.0/http/server.ts"; import { createClient } from "https://esm.sh/@supabase/supabase-js@2";  serve(async (req) => {   const { compteur_id, montant_fcfa, mode_paiement, telephone_mm } = await req.json();   const supabase = createClient(     Deno.env.get("SUPABASE_URL")!,     Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!   );   const authHeader = req.headers.get("Authorization")!;   const token = authHeader.replace("Bearer ", "");   const { data: { user } } = await supabase.auth.getUser(token);    if (!user) return new Response(JSON.stringify({ error: "Non autorisé" }), { status: 401 });    // Étape 1 : Appel à la passerelle Mobile Money (TMoney ou Flooz)   const passerelle = mode_paiement === "TMONEY"     ? Deno.env.get("TMONEY_API_URL")     : Deno.env.get("FLOOZ_API_URL");    const paymentResponse = await fetch(passerelle!, {     method: "POST",     headers: { "Content-Type": "application/json",                 "Authorization": "Bearer " + Deno.env.get("MM_API_KEY") },     body: JSON.stringify({ amount: montant_fcfa, phone: telephone_mm }),   });   const paymentResult = await paymentResponse.json();    if (!paymentResult.success) {     return new Response(JSON.stringify({ error: "Paiement refusé", details: paymentResult }), { status: 402 });   }    // Étape 2 : Génération du jeton à 20 chiffres via API CEET   const ceetResponse = await fetch(Deno.env.get("CEET_TOKEN_API_URL")!, {     method: "POST",     headers: { "Authorization": "Bearer " + Deno.env.get("CEET_API_KEY") },     body: JSON.stringify({ meter_serial: compteur_id, amount: montant_fcfa }),   });   const { token_20_digits } = await ceetResponse.json();    // Étape 3 : Enregistrement en base de données   const { data: transaction } = await supabase.from("transactions").insert({     compteur_id, utilisateur_id: user.id,     montant_fcfa, mode_paiement,     statut: "SUCCES",     reference_mobile_money: paymentResult.reference,     completed_at: new Date().toISOString(),   }).select().single();    await supabase.from("jetons").insert({     transaction_id: transaction.id,     code_20_chiffres: token_20_digits,     statut: "GENERE",   });    return new Response(JSON.stringify({ success: true, jeton: token_20_digits }), {     headers: { "Content-Type": "application/json" },   }); });
+P0458	[Heading 2]	Conclusion
+P0459	[Normal]	Dans ce chapitre, nous avons montré comment le projet CEET-CONNECT a été concrètement mis en œuvre. Les ressources matérielles et logicielles ont été présentées et justifiées. L'architecture Flutter/Supabase, les scripts SQL de création de la base de données PostgreSQL avec RLS, et les extraits de code des services Flutter et des Edge Functions Deno ont démontré la cohérence et la robustesse technique de la solution. Cette réalisation marque une étape décisive dans la construction d'un outil digital répondant aux besoins réels des abonnés CEET au Togo.
+P0463	[Normal]	CHAPITRE 5 : GUIDES DE DÉPLOIEMENT ET D'EXPLOITATION
+P0465	[Normal]	────────────────────────────────────────
+P0467	[Heading 2]	Introduction
+P0468	[Normal]	Ce chapitre fournit les indications nécessaires pour installer, configurer et mettre en production la solution CEET-CONNECT. Il décrit les prérequis techniques, les étapes de déploiement de l'application Flutter (Android & iOS) et du backend Supabase, ainsi que les procédures d'exploitation courante du système. L'objectif est de garantir une mise en service efficace, stable et reproductible.
+P0469	[Heading 2]	5.1. Configuration matérielle et logicielle requise
+P0470	[Heading 3]	5.1.1. Configuration minimale recommandée (développement)
+P0471	[List Paragraph]	Processeur : Intel Core i5 12e génération ou équivalent AMD Ryzen 5 ;
+P0472	[List Paragraph]	Mémoire RAM : 16 Go minimum (32 Go recommandés pour les émulateurs Android) ;
+P0473	[List Paragraph]	Disque dur : 100 Go d'espace libre minimum (SDK Android, iOS simulator, projets) ;
+P0474	[List Paragraph]	Système d'exploitation : Windows 11 (Android uniquement), macOS Ventura+ (Android + iOS), Ubuntu 22.04+ (Android uniquement) ;
+P0475	[List Paragraph]	Connexion Internet stable : indispensable pour Supabase, npm/pub.dev et les tests API.
+P0476	[Heading 2]	5.2. Installation de l'environnement de développement
+P0477	[Heading 3]	a. Installation de Flutter SDK
+P0478	[Normal]	Étape 1 : Télécharger le Flutter SDK depuis le site officiel : https://flutter.dev/docs/get-started/install. Sélectionner la plateforme cible (Windows, macOS ou Linux).
+P0479	[Normal]	Étape 2 : Extraire l'archive téléchargée dans un répertoire dédié (ex: C:\flutter sur Windows, ~/flutter sur macOS/Linux) et ajouter Flutter au PATH système.
+P0480	[Normal]	Étape 3 : Exécuter la commande de diagnostic pour vérifier l'installation et les dépendances manquantes :
+P0481	[Normal]	flutter doctor -v
+P0482	[Normal]	Étape 4 : Résoudre les dépendances signalées (Android Studio, licence Android SDK, Xcode pour macOS). Confirmer la résolution avec : flutter doctor
+P0483	[Heading 3]	b. Installation d'Android Studio
+P0484	[Normal]	Étape 1 : Télécharger Android Studio depuis : https://developer.android.com/studio. Choisir la version stable la plus récente.
+P0485	[Normal]	Étape 2 : Installer Android Studio et, via le SDK Manager, installer : Android SDK Platform 34+, Android Build Tools 34+, Android Emulator.
+P0486	[Normal]	Étape 3 : Créer un émulateur Android (AVD Manager) pour les tests : Android 14 (API 34), RAM 2 Go minimum, stockage 8 Go.
+P0487	[Normal]	Étape 4 : Installer les plugins Flutter et Dart dans Android Studio (Fichier > Paramètres > Plugins).
+P0488	[Heading 3]	c. Installation de la Supabase CLI
+P0489	[Normal]	La Supabase CLI permet de gérer les projets Supabase localement, d'exécuter les migrations de base de données et de déployer les Edge Functions.
+P0490	[Normal]	# Installation via npm (Node.js requis) npm install -g supabase  # Vérification de l'installation supabase --version  # Connexion au compte Supabase supabase login
+P0491	[Heading 3]	d. Configuration du projet Flutter
+P0492	[Normal]	Étape 1 : Cloner le dépôt GitHub du projet :
+P0493	[Normal]	git clone https://github.com/[votre-repo]/ceet-connect.git cd ceet-connect
+P0494	[Normal]	Étape 2 : Installer les dépendances Dart/Flutter du projet :
+P0495	[Normal]	flutter pub get
+P0496	[Normal]	Étape 3 : Créer le fichier de configuration des variables d'environnement .env à la racine du projet Flutter et y ajouter les clés Supabase :
+P0497	[Normal]	SUPABASE_URL=https://[votre-projet-id].supabase.co SUPABASE_ANON_KEY=[votre-anon-key-publique]
+P0498	[Heading 2]	5.3. Guide de déploiement
+P0499	[Heading 3]	5.3.1. Déploiement du backend Supabase
+P0500	[Normal]	Étape 1 : Créer un nouveau projet sur https://app.supabase.com. Choisir la région la plus proche (Frankfurt pour l'Afrique de l'Ouest). Conserver précieusement les clés API (URL, anon key, service role key).
+P0501	[Normal]	Étape 2 : Lier le projet local à Supabase et exécuter les migrations SQL :
+P0502	[Normal]	supabase link --project-ref [votre-project-ref] supabase db push
+P0503	[Normal]	Étape 3 : Configurer les variables d'environnement secrètes pour les Edge Functions (TMoney, Flooz, AfricasTalking, CEET API) depuis le dashboard Supabase > Settings > Edge Functions > Secrets.
+P0504	[Normal]	Étape 4 : Déployer les Edge Functions :
+P0505	[Normal]	supabase functions deploy initiate-recharge supabase functions deploy check-soldes supabase functions deploy send-sms-alert
+P0506	[Heading 3]	5.3.2. Déploiement de l'application Android (Google Play Store)
+P0507	[Normal]	Étape 1 : Générer une clé de signature release pour l'application Android :
+P0508	[Normal]	keytool -genkey -v -keystore ceet-connect.keystore   -alias ceet-connect -keyalg RSA -keysize 2048 -validity 10000
+P0509	[Normal]	Étape 2 : Configurer la signature dans android/app/build.gradle et android/key.properties.
+P0510	[Normal]	Étape 3 : Générer l'APK ou le fichier App Bundle de production :
+P0511	[Normal]	# Générer l'App Bundle (recommandé pour Google Play) flutter build appbundle --release  # Générer l'APK de distribution directe flutter build apk --release
+P0512	[Normal]	Étape 4 : Uploader le fichier .aab sur la Google Play Console et compléter les informations de l'application (description, captures d'écran, politique de confidentialité).
+P0513	[Heading 3]	5.3.3. Déploiement de l'application iOS (App Store)
+P0514	[Normal]	NB : Cette étape nécessite un Mac avec Xcode installé et un compte Apple Developer actif (99 USD/an).
+P0515	[Normal]	Étape 1 : Ouvrir le projet iOS dans Xcode :
+P0516	[Normal]	open ios/Runner.xcworkspace
+P0517	[Normal]	Étape 2 : Configurer le Bundle Identifier (ex: com.ceetconnect.app), l'équipe de développement et le profil de provisioning dans les paramètres Xcode.
+P0518	[Normal]	Étape 3 : Générer l'archive de production depuis Flutter :
+P0519	[Normal]	flutter build ipa --release
+P0520	[Normal]	Étape 4 : Uploader l'archive .ipa sur App Store Connect via Xcode Organizer ou Transporter.
+P0521	[Heading 2]	5.4. Guide d'exploitation
+P0522	[Heading 3]	5.4.1. Surveillance et logs
+P0523	[List Paragraph]	Logs Supabase : accessibles depuis le dashboard Supabase > Logs. Les logs des Edge Functions, de la base de données et de l'authentification sont consultables en temps réel.
+P0524	[List Paragraph]	Alertes de performance : Supabase envoie des alertes email automatiques en cas de dépassement des quotas ou d'erreurs critiques.
+P0525	[List Paragraph]	Monitoring des transactions : un tableau de bord administrateur dans l'application permet de surveiller le volume et le statut des transactions en temps réel.
+P0526	[Heading 3]	5.4.2. Sauvegarde des données
+P0527	[List Paragraph]	Supabase effectue des sauvegardes automatiques quotidiennes de la base de données PostgreSQL (plan Pro et supérieur) ;
+P0528	[List Paragraph]	Des exports manuels de la base de données peuvent être réalisés via la Supabase CLI : supabase db dump --file backup.sql
+P0529	[List Paragraph]	Les Edge Functions et les configurations sont versionnées dans le dépôt Git du projet.
+P0530	[Heading 2]	Conclusion
+P0531	[Normal]	Ce chapitre a formalisé l'ensemble des opérations techniques nécessaires à l'installation et à l'exploitation de CEET-CONNECT. Grâce à la documentation claire de l'environnement Flutter, de la Supabase CLI et des procédures de déploiement sur les stores Android et iOS, la mise en production de la solution peut être réalisée de manière autonome et reproductible.
+P0535	[Normal]	CHAPITRE 6 : GUIDE D'UTILISATION
+P0537	[Normal]	────────────────────────────────────────
+P0539	[Heading 2]	Introduction
+P0540	[Normal]	Ce chapitre présente les informations essentielles pour prendre en main et utiliser efficacement l'application CEET-CONNECT. Il décrit le parcours complet des trois types d'utilisateurs du système (Abonné, Administrateur, Agent CEET), les principales fonctionnalités accessibles selon les rôles, ainsi que les étapes pour naviguer dans l'interface, gérer les compteurs et effectuer les opérations principales.
+P0541	[Heading 2]	6.1. Parcours de l'Abonné / Utilisateur
+P0542	[Heading 3]	Étape 1 : Téléchargement et installation de l'application
+P0543	[Normal]	L'application CEET-CONNECT est disponible gratuitement sur :
+P0544	[List Paragraph]	Google Play Store (Android) : rechercher « CEET-CONNECT » ou scanner le QR Code disponible sur le site officiel ;
+P0545	[List Paragraph]	Apple App Store (iOS) : rechercher « CEET-CONNECT » ou scanner le QR Code officiel.
+P0546	[Normal]	Une fois installée, l'application requiert l'autorisation d'envoi de notifications push pour les alertes de solde bas.
+P0547	[Heading 3]	Étape 2 : Inscription
+P0548	[Normal]	Au premier lancement, l'abonné est accueilli par l'écran de bienvenue CEET-CONNECT. Pour créer un compte :
+P0549	[List Paragraph]	Appuyer sur « Créer un compte » ;
+P0550	[List Paragraph]	Saisir le nom, prénom, numéro de téléphone (utilisé pour les SMS d'alerte), adresse email et mot de passe (minimum 8 caractères) ;
+P0551	[List Paragraph]	Appuyer sur « S'inscrire ».
+P0552	[Normal]	Un code OTP (One-Time Password) à 6 chiffres est immédiatement envoyé à l'adresse email renseignée.
+P0553	[Heading 3]	Étape 3 : Validation du code OTP
+P0554	[Normal]	L'écran de vérification OTP s'affiche automatiquement. L'abonné :
+P0555	[List Paragraph]	Consulte sa boîte email et relève le code OTP à 6 chiffres reçu (validité : 10 minutes) ;
+P0556	[List Paragraph]	Saisit le code dans les cases dédiées de l'application ;
+P0557	[List Paragraph]	Appuie sur « Vérifier ». Si le code est correct, le compte est activé et l'abonné est automatiquement redirigé vers son tableau de bord.
+P0558	[Normal]	En cas d'expiration du code, un bouton « Renvoyer le code » est disponible après un délai de 60 secondes.
+P0559	[Heading 3]	Étape 4 : Connexion
+P0560	[Normal]	Pour les connexions suivantes, l'abonné saisit simplement son email et son mot de passe sur l'écran de connexion et appuie sur « Se connecter ». L'application maintient la session active pour éviter une reconnexion à chaque utilisation. En cas d'oubli du mot de passe, le lien « Mot de passe oublié ? » déclenche l'envoi d'un email de réinitialisation.
+P0561	[Heading 3]	Étape 5 : Enregistrement d'un compteur Cash Power
+P0562	[Normal]	Depuis le tableau de bord principal :
+P0563	[List Paragraph]	Appuyer sur le bouton « + Ajouter un compteur » ;
+P0564	[List Paragraph]	Saisir le numéro de série du compteur CEET (inscrit sur la façade du compteur, généralement 10 à 14 chiffres) ;
+P0565	[List Paragraph]	Attribuer un nom personnalisé au compteur (ex: « Maison », « Commerce », « Parents ») pour faciliter l'identification ;
+P0566	[List Paragraph]	Appuyer sur « Enregistrer ». L'application interroge l'API CEET pour confirmer la validité du numéro de série.
+P0567	[Normal]	Le compteur apparaît immédiatement sur le tableau de bord avec son solde actuel et l'estimation de l'autonomie restante en jours.
+P0568	[Heading 3]	Étape 6 : Consultation du solde et de l'autonomie
+P0569	[Normal]	Sur le tableau de bord principal, chaque compteur enregistré affiche :
+P0570	[List Paragraph]	Le solde actuel en FCFA, mis à jour en temps réel via Supabase Realtime ;
+P0571	[List Paragraph]	L'autonomie estimée en nombre de jours, calculée par l'algorithme prédictif basé sur l'historique de consommation ;
+P0572	[List Paragraph]	Un indicateur visuel coloré (vert = solde confortable, orange = attention, rouge = critique) ;
+P0573	[List Paragraph]	La date et l'heure de la dernière mise à jour du solde.
+P0574	[Normal]	En appuyant sur un compteur spécifique, l'abonné accède à sa fiche détaillée : historique des 10 dernières recharges, graphique de consommation mensuelle et paramètres d'alerte.
+P0575	[Heading 3]	Étape 7 : Configuration des alertes SMS
+P0576	[Normal]	Pour configurer l'alerte SMS d'un compteur :
+P0577	[List Paragraph]	Accéder à la fiche du compteur en appuyant dessus depuis le tableau de bord ;
+P0578	[List Paragraph]	Appuyer sur « Paramètres de l'alerte » ;
+P0579	[List Paragraph]	Saisir le montant de solde seuil en FCFA à partir duquel l'alerte doit être déclenchée (ex: 2 000 FCFA) ;
+P0580	[List Paragraph]	Sélectionner le canal de notification : SMS uniquement, push uniquement, ou les deux ;
+P0581	[List Paragraph]	Activer/désactiver les alertes via le bouton bascule ;
+P0582	[List Paragraph]	Appuyer sur « Enregistrer ».
+P0583	[Normal]	Dès que le solde du compteur passe sous le seuil configuré, un SMS automatique est envoyé au numéro de téléphone enregistré et/ou une notification push est affichée sur le smartphone.
+P0584	[Heading 3]	Étape 8 : Effectuer une recharge Cash Power
+P0585	[Normal]	Pour recharger un compteur depuis l'application :
+P0586	[List Paragraph]	Depuis la fiche du compteur, appuyer sur « Recharger » ;
+P0587	[List Paragraph]	Sélectionner le montant de recharge souhaité parmi les options prédéfinies (1 000, 2 000, 5 000, 10 000 FCFA) ou saisir un montant personnalisé (minimum 500 FCFA) ;
+P0588	[List Paragraph]	Choisir le mode de paiement Mobile Money : TMoney ou Flooz ;
+P0589	[List Paragraph]	Saisir le numéro de téléphone du compte Mobile Money à débiter ;
+P0590	[List Paragraph]	Appuyer sur « Confirmer et payer ». Un écran de confirmation récapitule les détails de la transaction. Confirmer en appuyant sur « Valider ».
+P0591	[Normal]	Traitement de la transaction (moins de 30 secondes) :
+P0592	[List Paragraph]	L'application affiche un indicateur de chargement ;
+P0593	[List Paragraph]	La passerelle TMoney ou Flooz débite le compte Mobile Money ;
+P0594	[List Paragraph]	La Supabase Edge Function génère le jeton à 20 chiffres via l'API CEET ;
+P0595	[List Paragraph]	Le jeton est affiché en grand à l'écran avec un bouton « Copier le code ».
+P0596	[Normal]	L'abonné saisit ce code à 20 chiffres sur le clavier de son compteur électrique CEET pour créditer son compteur. La transaction est enregistrée dans l'historique et le solde est mis à jour automatiquement.
+P0597	[Heading 3]	Étape 9 : Consultation de l'historique des recharges
+P0598	[Normal]	Depuis le menu de navigation :
+P0599	[List Paragraph]	Accéder à la section « Historique » ;
+P0600	[List Paragraph]	Visualiser la liste chronologique de toutes les transactions de recharge avec : date/heure, compteur concerné, montant, mode de paiement (TMoney/Flooz), statut de la transaction et jeton généré ;
+P0601	[List Paragraph]	Filtrer par compteur ou par période (7 jours, 30 jours, 3 mois) ;
+P0602	[List Paragraph]	Appuyer sur une transaction pour voir son détail complet et réafficher le jeton généré.
+P0603	[Heading 2]	6.2. Parcours de l'Administrateur
+P0604	[Heading 3]	Accès au back-office
+P0605	[Normal]	L'Administrateur accède au back-office CEET-CONNECT via le dashboard Supabase (https://app.supabase.com) ou via une interface web dédiée accessible depuis le menu de l'application Flutter après identification avec un compte de rôle ADMIN.
+P0606	[Heading 3]	Gestion des utilisateurs
+P0607	[List Paragraph]	Lister l'ensemble des comptes utilisateurs avec filtres (rôle, statut, date d'inscription) ;
+P0608	[List Paragraph]	Activer ou suspendre un compte utilisateur en cas de comportement abusif ou de fraude ;
+P0609	[List Paragraph]	Consulter le détail d'un compte : compteurs enregistrés, historique des transactions, alertes configurées ;
+P0610	[List Paragraph]	Modifier le rôle d'un utilisateur (promouvoir un Abonné en Agent CEET).
+P0611	[Heading 3]	Supervision des transactions
+P0612	[List Paragraph]	Tableau de bord en temps réel : volume de transactions du jour, total des recharges en FCFA, taux de succès/échec ;
+P0613	[List Paragraph]	Liste paginée de toutes les transactions avec filtres (statut, mode de paiement, compteur, utilisateur) ;
+P0614	[List Paragraph]	Consultation du détail de chaque transaction et du jeton généré.
+P0615	[Heading 3]	Configuration système
+P0616	[List Paragraph]	Gestion des montants de recharge disponibles ;
+P0617	[List Paragraph]	Configuration des templates de SMS d'alerte ;
+P0618	[List Paragraph]	Gestion des seuils d'alerte par défaut pour les nouveaux comptes ;
+P0619	[List Paragraph]	Consultation des logs système et des rapports d'erreurs.
+P0620	[Heading 2]	6.3. Parcours de l'Agent CEET
+P0621	[Heading 3]	Traitement des tickets de support
+P0622	[Normal]	L'Agent CEET accède à la liste des tickets de support ouverts par les abonnés via son interface dédiée dans l'application. Pour chaque ticket :
+P0623	[List Paragraph]	Lire la description du problème signalé par l'abonné (transaction non aboutie, jeton incorrect, solde non mis à jour) ;
+P0624	[List Paragraph]	Consulter l'historique complet des transactions de l'abonné concerné ;
+P0625	[List Paragraph]	Valider ou annuler une transaction en anomalie ;
+P0626	[List Paragraph]	Générer un jeton de compensation manuel si une recharge a été débitée sans jeton généré ;
+P0627	[List Paragraph]	Clôturer le ticket avec un commentaire de résolution.
+P0628	[Heading 2]	Conclusion
+P0629	[Normal]	Ce chapitre a présenté le parcours complet des trois acteurs de CEET-CONNECT : l'Abonné qui gère ses compteurs et effectue ses recharges, l'Administrateur qui supervise la plateforme, et l'Agent CEET qui assure le support aux abonnés. L'interface simple et intuitive de l'application garantit une prise en main rapide par tous les profils d'utilisateurs, qu'ils soient technophiles ou néophytes du numérique.
+P0631	[Heading 1]	CONCLUSION GÉNÉRALE ET PERSPECTIVES D'AVENIR
+P0633	[Normal]	Ce travail nous a permis de concevoir et développer une solution numérique complète et innovante, dédiée à la gestion intelligente des compteurs d'électricité prépayés Cash Power de la CEET au Togo. L'objectif principal était de répondre à un problème quotidien réel et significatif : les coupures d'électricité imprévues subies par des centaines de milliers de foyers et d'entreprises togolaises, causées non par des défaillances du réseau, mais par l'absence d'outils numériques permettant un suivi proactif du solde prépayé.
+P0634	[Normal]	Grâce à une approche Agile Scrum rigoureuse, une analyse approfondie des besoins du terrain togolais, une modélisation claire à l'aide d'UML et une réalisation technique progressive, nous avons construit une application mobile robuste et complète, reposant sur les technologies les plus modernes et adaptées au marché local : Flutter pour le développement cross-platform et Supabase comme backend-as-a-service. L'architecture retenue garantit d'excellentes performances, une sécurité de niveau professionnel via les RLS PostgreSQL et les JWT, et une capacité d'évolution et de scalabilité permettant d'accueillir des dizaines de milliers d'utilisateurs sans refonte architecturale.
+P0635	[Normal]	Les fonctionnalités développées — consultation du solde en temps réel, algorithme prédictif d'autonomie en jours, alertes SMS proactives via AfricasTalking, recharge instantanée via TMoney et Flooz avec génération du jeton à 20 chiffres, gestion multi-compteurs — constituent une réponse directe, concrète et opérationnelle aux douleurs identifiées chez les abonnés CEET.
+P0637	[Normal]	Comme tout projet technologique en phase initiale, CEET-CONNECT peut continuer à évoluer et à s'enrichir. Plusieurs perspectives d'amélioration et d'extension peuvent être envisagées à moyen et long terme :
+P0638	[List Paragraph]	Mode hors-ligne partiel : permettre la consultation du dernier solde connu et de l'historique récent même sans connexion Internet, particulièrement utile dans les zones périurbaines à connectivité limitée ;
+P0639	[List Paragraph]	Extension aux villes secondaires : déploiement progressif vers Kpalimé, Atakpamé, Sokodé, Kara et Dapaong avec des partenariats locaux de distribution ;
+P0640	[List Paragraph]	Module d'économies d'énergie : analyse avancée de la consommation avec des recommandations personnalisées pour réduire les dépenses électriques ;
+P0641	[List Paragraph]	Extension géographique UEMOA : adaptation de la solution pour les marchés similaires du Bénin, de la Côte d'Ivoire et du Sénégal disposant de systèmes prépayés analogues ;
+P0642	[List Paragraph]	Intégration de nouveaux modes de paiement : QR Code, paiement par carte bancaire pour les utilisateurs disposant d'une carte Visa ou Mastercard ;
+P0643	[List Paragraph]	Intelligence artificielle prédictive avancée : modèle de machine learning pour affiner les prédictions d'autonomie en tenant compte des saisons, des appareils électroménagers et des habitudes horaires de l'abonné ;
+P0644	[List Paragraph]	Partenariat officiel CEET : accord de partenariat technique avec la Compagnie Énergie Électrique du Togo pour une intégration officielle et un accès direct aux API de gestion des compteurs.
+P0646	[Normal]	En conclusion, CEET-CONNECT pose les bases d'une gestion de l'énergie électrique plus intelligente, plus proactive et plus adaptée aux réalités numériques du Togo contemporain. Son développement et son déploiement à grande échelle permettront de réduire significativement les désagréments liés aux coupures imprévues, d'améliorer la qualité de vie des ménages et de contribuer activement à la transformation numérique du secteur des utilities en Afrique de l'Ouest.
+P0648	[Heading 1]	BIBLIOGRAPHIE ET WEBOGRAPHIE
+P0650	[Heading 2]	BIBLIOGRAPHIE
+P0651	[Normal]	[1] Pierre-Alain Muller, Survol de l'approche orientée objets. Disponible : https://www.irisa.fr/triskell/members/pierre-alain.muller/teaching/survolobjet
+P0652	[Normal]	[2] Jean Michel DOUDOUX, Développons en Java. Disponible : https://jmdoudoux.fr/java/dej/dej_2_40.pdf
+P0653	[Normal]	[3] Eric GAMMA, Richard HELM, Ralph JOHNSON, John VLISSIDES, Design Patterns : Elements of Reusable Object-Oriented Software. Addison-Wesley, 1994.
+P0655	[Heading 2]	WEBOGRAPHIE
+P0656	[Normal]	[4] Le grand frère, [En ligne]. Disponible : https://legrandfrere.africa/etablissement/ipnet-institute-of-technology/. [Consulté le 10 janvier 2026]
+P0657	[Normal]	[5] Documentation officielle Flutter, [En ligne]. Disponible : https://flutter.dev/docs. [Consulté le 15 janvier 2026]
+P0658	[Normal]	[6] Documentation officielle Supabase, [En ligne]. Disponible : https://supabase.com/docs. [Consulté le 15 janvier 2026]
+P0659	[Normal]	[7] Auth0, Introduction to JSON Web Tokens, [En ligne]. Disponible : https://auth0.com/docs/secure/tokens/json-web-tokens. [Consulté le 20 janvier 2026]
+P0660	[Normal]	[8] OWASP, OWASP Top Ten Web Application Security Risks, [En ligne]. Disponible : https://owasp.org/www-project-top-ten/. [Consulté le 22 janvier 2026]
+P0661	[Normal]	[9] AfricasTalking, Documentation API SMS Togo, [En ligne]. Disponible : https://developers.africastalking.com/docs/sms. [Consulté le 01 février 2026]
+P0662	[Normal]	[10] Wikipedia, UML (Informatique), [En ligne]. Disponible : https://fr.wikipedia.org/wiki/UML_(informatique). [Consulté le 05 février 2026]
+P0663	[Normal]	[11] Go Online, IPNET Institute of Technology, [En ligne]. Disponible : https://www.goafricaonline.com/tg/5014-ipnet-institute-of-technology. [Consulté le 05 février 2026]
+P0664	[Normal]	[12] Blog Gestion de Projet, La méthode Agile Scrum, [En ligne]. Disponible : https://blog-gestion-de-projet.com/agilite-et-scrum-fondamentaux/methodologie-scrum/. [Consulté le 10 février 2026]
+P0665	[Normal]	[13] IdeaScale, 7 avantages cruciaux du diagramme UML, [En ligne]. Disponible : https://ideascale.com/fr/blogues/uml-diagramme-avantages/. [Consulté le 12 février 2026]
+P0666	[Normal]	[14] CEET — Compagnie Énergie Électrique du Togo, [En ligne]. Disponible : https://www.ceet-togo.com. [Consulté le 15 février 2026]
+P0667	[Normal]	[15] Togocom TMoney, Services Mobile Money, [En ligne]. Disponible : https://www.togocom.tg/tmoney. [Consulté le 15 février 2026]
+P0668	[Normal]	[16] Moov Africa Flooz, Services Mobile Money, [En ligne]. Disponible : https://www.moov-africa.tg/flooz. [Consulté le 15 février 2026]
+P0669	[Normal]	[17] Supabase Blog, Row Level Security, [En ligne]. Disponible : https://supabase.com/docs/guides/database/row-level-security. [Consulté le 20 février 2026]
+P0670	[Normal]	[18] Miro, Qu'est-ce qu'un diagramme UML ?, [En ligne]. Disponible : https://miro.com/fr/diagramme/qu-est-ce-qu-un-diagramme-uml/. [Consulté le 01 mars 2026]
+P0671	[Normal]	[19] Google, Dart Language Tour, [En ligne]. Disponible : https://dart.dev/guides/language/language-tour. [Consulté le 05 mars 2026]
+P0672	[Normal]	[20] IPNET Institute of Technology, Dépliant officiel, [En ligne]. Disponible : https://www.ipnetinstitute.com/docs/depliant.pdf. [Consulté le 10 mars 2026]
+
+TABLE 0 (1x2)
+R000	MINISTERE DE L'ENSEIGNEMENT | SUPERIEUR ET DE LA RECHERCHE || REPUBLIQUE TOGOLAISE | Travail - Liberté - Patrie
+
+TABLE 1 (1x3)
+R000	Président du jury : | Dr EDJEOU | Docteur en cryptographie || Directeur de mémoire : | M. BATANA Alou Pougnozi | Ingénieur Logiciel || Examinateur : | M. ASSOU Y. Mokpokpo | Ingénieur Logiciel
+
+TABLE 2 (31x4)
+R000	Sprint || Fonctionnalité / Sous-section || User Points || Estimation (FCFA)
+R001	1. Design UI/UX || Maquettes écran d'accueil & tableau de bord || 20 || 160 000
+R002	 || Écrans gestion compteurs & soldes || 18 || 144 000
+R003	 || Écrans processus de recharge Mobile Money || 20 || 160 000
+R004	 || Écrans historique & statistiques || 15 || 120 000
+R005	 || Tests ergonomie & retours utilisateurs || 12 || 96 000
+R006	2. Authentification || Inscription email + vérification OTP || 8 || 64 000
+R007	 || Connexion & gestion du profil || 5 || 40 000
+R008	 || Gestion des rôles (Abonné / Admin / Agent) || 6 || 48 000
+R009	 || Réinitialisation mot de passe || 4 || 32 000
+R010	3. Gestion Compteurs || Enregistrement d'un compteur CEET || 8 || 64 000
+R011	 || Consultation du solde en temps réel || 10 || 80 000
+R012	 || Algorithme prédictif autonomie (jours) || 15 || 120 000
+R013	 || Gestion multi-compteurs (dashboard) || 12 || 96 000
+R014	4. Alertes SMS || Configuration seuil d'alerte par compteur || 6 || 48 000
+R015	 || Intégration AfricasTalking SMS API || 10 || 80 000
+R016	 || Notifications push Supabase Realtime || 8 || 64 000
+R017	5. Recharge & Paiement || Intégration passerelle TMoney || 15 || 120 000
+R018	 || Intégration passerelle Flooz || 15 || 120 000
+R019	 || Génération & affichage jeton 20 chiffres || 12 || 96 000
+R020	 || Historique des transactions || 8 || 64 000
+R021	6. Back-office Admin || Tableau de bord administrateur || 12 || 96 000
+R022	 || Gestion utilisateurs & compteurs || 10 || 80 000
+R023	 || Module Agent CEET (support tickets) || 10 || 80 000
+R024	7. Déploiement || Configuration CI/CD & stores (Play/AppStore) || 15 || 120 000
+R025	 || Déploiement Supabase production || 10 || 80 000
+R026	 || Tests & QA en production || 12 || 96 000
+R027	8. Formation & Marketing || Élaboration guide utilisateur || 5 || 40 000
+R028	 || Création site vitrine & campagne digitale || 15 || 120 000
+R029	 || Démo & présentation investisseurs || 10 || 80 000
+R030	TOTAL ||  || 316 || 2 528 000
+
+TABLE 3 (22x5)
+R000	N° || Phase / Sprint || Date début || Date fin || Durée (jours)
+R001	1 || Préparation & planification || 01/01/2026 || 31/01/2026 || 31
+R002	 || Étude de faisabilité & analyse des besoins || 01/01/2026 || 14/01/2026 || 14
+R003	 || Conception UI/UX (maquettes Figma) || 15/01/2026 || 31/01/2026 || 17
+R004	2 || Développement — Backend Supabase || 01/02/2026 || 28/02/2026 || 28
+R005	 || Schéma BDD PostgreSQL & RLS || 01/02/2026 || 10/02/2026 || 10
+R006	 || Authentification & gestion des rôles || 11/02/2026 || 20/02/2026 || 10
+R007	 || Edge Functions (Mobile Money, SMS, Jeton) || 21/02/2026 || 28/02/2026 || 8
+R008	3 || Développement — Frontend Flutter || 01/03/2026 || 30/04/2026 || 60
+R009	 || Modules authentification & profil || 01/03/2026 || 15/03/2026 || 15
+R010	 || Modules compteurs, solde & autonomie || 16/03/2026 || 31/03/2026 || 16
+R011	 || Module alertes SMS & push notifications || 01/04/2026 || 15/04/2026 || 15
+R012	 || Module recharge Mobile Money & jeton || 16/04/2026 || 30/04/2026 || 15
+R013	4 || Phase de tests || 01/05/2026 || 31/05/2026 || 31
+R014	 || Tests unitaires Flutter & Supabase || 01/05/2026 || 15/05/2026 || 15
+R015	 || Tests d'intégration & recette utilisateur || 16/05/2026 || 31/05/2026 || 16
+R016	5 || Déploiement & mise en production || 01/06/2026 || 30/06/2026 || 30
+R017	 || Déploiement Supabase & Google Play / App Store || 01/06/2026 || 20/06/2026 || 20
+R018	 || Documentation technique & guides || 21/06/2026 || 30/06/2026 || 10
+R019	6 || Formation & clôture projet || 01/07/2026 || 31/08/2026 || 61
+R020	 || Bêta-test & ajustements terrain Lomé || 01/07/2026 || 31/07/2026 || 31
+R021	 || Lancement officiel & support utilisateurs || 01/08/2026 || 31/08/2026 || 31
+
+TABLE 4 (4x2)
+R000	Acteur || Rôle et Droits
+R001	Abonné / Utilisateur || Acteur principal du système. Il s'inscrit, enregistre ses compteurs CEET Cash Power, consulte ses soldes en temps réel, visualise son autonomie restante, configure ses alertes SMS, achète des recharges via Mobile Money et accède à son historique de consommation.
+R002	Administrateur || Gestionnaire global de la plateforme CEET-CONNECT. Il administre les comptes utilisateurs, supervise toutes les transactions, gère les paramètres système (tarifs, seuils SMS, templates), accède aux tableaux de bord analytiques et assure la maintenance de la plateforme.
+R003	Agent CEET || Personnel de support de la CEET intégré au système. Il traite les tickets de support des abonnés, valide ou annule les transactions en anomalie, consulte l'historique des recharges pour résolution des litiges et peut émettre des jetons de compensation manuels.
+
+TABLE 5 (22x4)
+R000	Acteur || Cas d'utilisation mère || Cas d'utilisation enfants || Description
+R001	Abonné || S'authentifier || S'inscrire || Création de compte avec email + validation OTP
+R002	 ||  || Se connecter || Connexion avec email et mot de passe, génération JWT
+R003	 ||  || Réinitialiser mot de passe || Envoi de lien de réinitialisation par email
+R004	Abonné || Gérer ses compteurs || Ajouter un compteur || Enregistrement d'un nouveau compteur CEET par numéro de série
+R005	 ||  || Consulter le solde || Affichage du solde en temps réel et autonomie en jours
+R006	 ||  || Modifier un compteur || Mise à jour du nom ou des paramètres d'un compteur enregistré
+R007	 ||  || Supprimer un compteur || Retrait d'un compteur de la liste de l'utilisateur
+R008	Abonné || Gérer les alertes || Configurer seuil SMS || Définition du montant de solde déclenchant l'alerte
+R009	 ||  || Activer/désactiver alertes || Activation ou suspension des alertes SMS pour un compteur
+R010	Abonné || Effectuer une recharge || Sélectionner le montant || Choix du montant de recharge parmi les options disponibles
+R011	 ||  || Payer via TMoney || Débit du compte TMoney de l'utilisateur
+R012	 ||  || Payer via Flooz || Débit du compte Flooz de l'utilisateur
+R013	 ||  || Recevoir le jeton 20ch. || Affichage immédiat du jeton à saisir sur le compteur
+R014	Abonné || Consulter historique || Voir les transactions || Liste paginée des recharges avec date, montant et jeton
+R015	 ||  || Voir les statistiques || Graphiques de consommation par période
+R016	Administrateur || Gérer les utilisateurs || Lister les utilisateurs || Affichage paginé de tous les comptes
+R017	 ||  || Activer / Suspendre || Modification du statut d'un compte utilisateur
+R018	 ||  || Voir les transactions || Consultation de toutes les transactions de la plateforme
+R019	Agent CEET || Gérer le support || Traiter un ticket || Prise en charge et résolution d'une demande utilisateur
+R020	 ||  || Valider une transaction || Confirmation manuelle d'une transaction en anomalie
+R021	 ||  || Émettre un jeton manuel || Génération d'un jeton de compensation pour l'abonné
+
+TABLE 6 (5x2)
+R000	Matériel || Description
+R001	Ordinateur portable de développement || Processeur Intel Core i5 12ème génération, RAM : 16 Go DDR4, SSD : 512 Go NVMe
+R002	Smartphone Android (tests) || Smartphone Android 13, RAM : 8 Go — Tests de l'application Flutter en conditions réelles
+R003	Smartphone iOS (tests) || iPhone via simulateur Xcode — Tests compatibilité iOS de l'application Flutter
+R004	Connexion Internet || Fibre optique + forfait Mobile 4G (Togocom) — Tests en conditions réseau togolais
+
+TABLE 7 (17x3)
+R000	Logiciel / Technologie || Rôle || Version
+R001	Windows 11 || Système d'exploitation principal de développement || 24H2
+R002	Flutter SDK || Développement de l'application mobile cross-platform (Android & iOS) || 3.32.x
+R003	Dart SDK || Langage de programmation de Flutter || 3.8.x
+R004	Android Studio || IDE principal de développement Flutter, émulateur Android intégré || 2024.3
+R005	Visual Studio Code || Éditeur de code complémentaire, extensions Flutter/Dart || 1.95+
+R006	Supabase || Backend-as-a-Service : BDD PostgreSQL, Auth, API, Realtime, Edge Functions || 2.x (Cloud)
+R007	Supabase CLI || Gestion locale du projet Supabase, migrations BDD, déploiement Edge Functions || 1.200+
+R008	PostgreSQL || Moteur de base de données relationnelle (via Supabase) || 15.x
+R009	Deno || Runtime JavaScript/TypeScript pour les Supabase Edge Functions || 1.40+
+R010	Draw.io (diagrams.net) || Création des diagrammes UML et des illustrations architecturales || 27.0+
+R011	Figma || Conception des maquettes UI/UX de l'application CEET-CONNECT || Version web
+R012	Postman || Tests des API REST Supabase PostgREST et des Edge Functions || 11.x
+R013	Git || Gestion du versionnage du code source || 2.49+
+R014	GitHub || Hébergement du dépôt Git du projet, collaboration et CI/CD || Version web
+R015	GanttProject || Élaboration du diagramme de Gantt du planning prévisionnel || 3.3+
+R016	AfricasTalking SDK || Envoi programmatique des SMS d'alerte aux abonnés || Dernière version stable

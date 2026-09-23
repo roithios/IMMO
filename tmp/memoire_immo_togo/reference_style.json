@@ -1,0 +1,170 @@
+{
+  "input": "C:\\Users\\user\\Downloads\\CEET-CONNECT_Memoire_Licence_IPNET.docx",
+  "fonts_by_char_count": {
+    "Courier New": 11722
+  },
+  "direct_run_formatting_runs": 1323,
+  "direct_paragraph_formatting_paragraphs": 641,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 4,
+      "text": "MEMOIRE DE FIN DE FORMATION EN VUE DE L'OBTENTION DU",
+      "style": "Normal"
+    },
+    {
+      "para_index": 5,
+      "text": "DIPLOME DE LICENCE PROFESSIONNELLE",
+      "style": "Normal"
+    },
+    {
+      "para_index": 14,
+      "text": "CEET-CONNECT : APPLICATION MOBILE",
+      "style": "Normal"
+    },
+    {
+      "para_index": 15,
+      "text": "DE GESTION ET DE RECHARGE",
+      "style": "Normal"
+    },
+    {
+      "para_index": 16,
+      "text": "DES COMPTEURS \u00c9LECTRIQUES",
+      "style": "Normal"
+    },
+    {
+      "para_index": 17,
+      "text": "PR\u00c9PAY\u00c9S CASH POWER",
+      "style": "Normal"
+    },
+    {
+      "para_index": 20,
+      "text": "[Votre NOM et Pr\u00e9noms]",
+      "style": "Normal"
+    },
+    {
+      "para_index": 128,
+      "text": "CHAPITRE 1 : PR\u00c9SENTATION DU CADRE DE FORMATION",
+      "style": "Normal"
+    },
+    {
+      "para_index": 161,
+      "text": "CHAPITRE 2 : \u00c9TUDE PR\u00c9ALABLE DU PROJET",
+      "style": "Normal"
+    },
+    {
+      "para_index": 198,
+      "text": "2.3.2.1. Applications Mobile Money natives (TMoney / Flooz)",
+      "style": "Normal"
+    },
+    {
+      "para_index": 205,
+      "text": "2.3.2.2. Portail client CEET (site web)",
+      "style": "Normal"
+    },
+    {
+      "para_index": 211,
+      "text": "2.3.2.3. Solutions internationales",
+      "style": "Normal"
+    },
+    {
+      "para_index": 301,
+      "text": "Tableau 1 : Tableau de l'\u00e9valuation financi\u00e8re du projet CEET-CONNECT",
+      "style": "Normal"
+    },
+    {
+      "para_index": 307,
+      "text": "Tableau 2 : Tableau du planning pr\u00e9visionnel du projet CEET-CONNECT",
+      "style": "Normal"
+    },
+    {
+      "para_index": 314,
+      "text": "CHAPITRE 3 : ANALYSE ET CONCEPTION",
+      "style": "Normal"
+    },
+    {
+      "para_index": 343,
+      "text": "Tableau 3 : Description textuelle des acteurs de CEET-CONNECT",
+      "style": "Normal"
+    },
+    {
+      "para_index": 359,
+      "text": "Tableau 4 : Tableau descriptif des cas d'utilisation par acteur",
+      "style": "Normal"
+    },
+    {
+      "para_index": 363,
+      "text": "Activit\u00e9 1 : Inscription de l'Abonn\u00e9",
+      "style": "Normal"
+    },
+    {
+      "para_index": 365,
+      "text": "Activit\u00e9 2 : Recharge Cash Power via Mobile Money",
+      "style": "Normal"
+    },
+    {
+      "para_index": 367,
+      "text": "Activit\u00e9 3 : D\u00e9clenchement d'une alerte SMS",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "text": "N\u00b0 d'ordre : XXXX",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "text": "MEMOIRE DE FIN DE FORMATION EN VUE DE L'OBTENTION DU",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "text": "DIPLOME DE LICENCE PROFESSIONNELLE",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 2,
+        "run_text": "N\u00b0 d'ordre : XXXX",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "run_text": "MEMOIRE DE FIN DE FORMATION EN VUE DE L'OBTENTION DU",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "DIPLOME DE LICENCE PROFESSIONNELLE",
+        "style": "Normal"
+      },
+      {
+        "para_index": 6,
+        "run_text": "Etablissement : ",
+        "style": "Normal"
+      },
+      {
+        "para_index": 6,
+        "run_text": "iPNet",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

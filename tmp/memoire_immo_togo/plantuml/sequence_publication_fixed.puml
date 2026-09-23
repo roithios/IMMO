@@ -1,0 +1,45 @@
+@startuml ImmoTogo_Sequence_Publication
+title Immo Togo - Publication d'une annonce
+autonumber
+skinparam shadowing false
+
+actor "Propriétaire" as Owner
+participant "Formulaire Flutter" as Form
+participant "Géolocalisation" as Geo
+participant "MediaController" as Media
+participant "Cloudinary" as Cloudinary
+participant "OwnerListingController" as ListingController
+participant "JWT Filter" as JwtFilter
+participant "ListingService" as Service
+database "PostgreSQL" as DB
+
+Owner -> Form : choisir type et localisation
+opt Type = CHAMBRE_SALON
+  Form -> Owner : demander le nombre de chambres [1..20]
+end
+Owner -> Form : prix, caution, commodités, contacts
+opt Ajouter la position
+  Form -> Geo : demander latitude / longitude
+  Geo --> Form : coordonnées GPS
+end
+Owner -> Form : sélectionner 1 à 6 photos
+
+loop Pour chaque nouvelle photo
+  Form -> Media : POST /api/owner/media/images + JWT
+  Media -> JwtFilter : vérifier le token
+  Media -> Cloudinary : téléverser l'image optimisée
+  Cloudinary --> Media : URL sécurisée
+  Media --> Form : URL de la photo
+end
+
+Form -> ListingController : POST /api/owner/listings + JWT + JSON
+ListingController -> JwtFilter : authentifier le propriétaire
+JwtFilter --> ListingController : identité validée
+ListingController -> Service : créer la demande
+Service -> Service : valider et calculer le total d'entrée
+Service -> DB : insérer l'annonce et les photos
+DB --> Service : annonce enregistrée
+Service --> ListingController : réponse de l'annonce
+ListingController --> Form : 201 Created
+Form --> Owner : publication réussie
+@enduml

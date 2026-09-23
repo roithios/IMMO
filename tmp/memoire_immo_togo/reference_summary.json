@@ -1,0 +1,74 @@
+{
+  "reference": "C:\\Users\\user\\Downloads\\CEET-CONNECT_Memoire_Licence_IPNET.docx",
+  "sha256": "a5a4832fd0953e07b2de5f83334375ad62cbca471809c879ab47484fbfb01426",
+  "paragraphs": 673,
+  "tables": 8,
+  "inline_shapes": 0,
+  "sections": 1,
+  "package_parts": [
+    {
+      "path": "[Content_Types].xml",
+      "size": 1965
+    },
+    {
+      "path": "_rels/.rels",
+      "size": 590
+    },
+    {
+      "path": "word/document.xml",
+      "size": 817450
+    },
+    {
+      "path": "word/_rels/document.xml.rels",
+      "size": 1471
+    },
+    {
+      "path": "word/footnotes.xml",
+      "size": 3018
+    },
+    {
+      "path": "word/endnotes.xml",
+      "size": 3012
+    },
+    {
+      "path": "word/header1.xml",
+      "size": 3004
+    },
+    {
+      "path": "word/footer1.xml",
+      "size": 3016
+    },
+    {
+      "path": "word/theme/theme1.xml",
+      "size": 8718
+    },
+    {
+      "path": "word/settings.xml",
+      "size": 3453
+    },
+    {
+      "path": "word/numbering.xml",
+      "size": 6204
+    },
+    {
+      "path": "word/styles.xml",
+      "size": 33279
+    },
+    {
+      "path": "word/webSettings.xml",
+      "size": 1060
+    },
+    {
+      "path": "word/fontTable.xml",
+      "size": 2017
+    },
+    {
+      "path": "docProps/core.xml",
+      "size": 643
+    },
+    {
+      "path": "docProps/app.xml",
+      "size": 993
+    }
+  ]
+}
